@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T02:29:09.666Z",
+ "updated": "2026-11-29T01:02:04.522Z",
  "items": [
   {
    "id": "v19987",
@@ -90,7 +90,7 @@
    "vote": 70,
    "started": "2026-11-03",
    "finished": "2026-11-27",
-   "hours": 18.1,
+   "hours": 23.8,
    "vtags": [
     {
      "name": "No Romance Plot",
@@ -179,7 +179,7 @@
     "guide": [],
     "vndb": "v15125"
    },
-   "lastmod": 1795832340
+   "lastmod": 1795913520
   },
   {
    "id": "v18334",
@@ -379,7 +379,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1795527853
+   "lastmod": 1795851960
   },
   {
    "id": "v47009",
@@ -1127,7 +1127,7 @@
    ],
    "makers": [],
    "price": null,
-   "low": null,
+   "low": 17.6,
    "paid": null,
    "releases": [
     {
@@ -1170,7 +1170,7 @@
     "guide": [],
     "vndb": "v63847"
    },
-   "lastmod": 1795594740
+   "lastmod": 1795859220
   },
   {
    "id": "v11093",
@@ -2715,7 +2715,7 @@
     "欢乐百世"
    ],
    "price": null,
-   "low": null,
+   "low": 124.2,
    "paid": null,
    "releases": [],
    "links": {
@@ -2740,7 +2740,7 @@
     ],
     "vndb": "v47771"
    },
-   "lastmod": 1795420200
+   "lastmod": 1795859280
   },
   {
    "id": "v59728",
@@ -2769,7 +2769,7 @@
    ],
    "makers": [],
    "price": null,
-   "low": null,
+   "low": 64,
    "paid": null,
    "releases": [],
    "links": {
@@ -2788,7 +2788,7 @@
     "guide": [],
     "vndb": "v59728"
    },
-   "lastmod": 1794982140
+   "lastmod": 1795858920
   },
   {
    "id": "v34743",
@@ -3521,7 +3521,7 @@
     "guide": [],
     "vndb": "v60213"
    },
-   "lastmod": 1791352253
+   "lastmod": 1795858680
   },
   {
    "id": "v63706",
@@ -6284,7 +6284,7 @@
    "vtags": [],
    "makers": [],
    "price": 76,
-   "low": null,
+   "low": 11.4,
    "paid": null,
    "releases": [],
    "links": {
@@ -6303,7 +6303,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795138200
+   "lastmod": 1795859040
   },
   {
    "id": "b:41e046c3-b1fb-8191-88bb-cd38f0314812",
@@ -6323,7 +6323,7 @@
    "vtags": [],
    "makers": [],
    "price": 18,
-   "low": null,
+   "low": 14.4,
    "paid": null,
    "releases": [],
    "links": {
@@ -6342,7 +6342,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795148340
+   "lastmod": 1795859220
   },
   {
    "id": "b:40f046c3-b1fb-8169-a18b-f4acad8c118f",
@@ -6400,7 +6400,7 @@
    "hours": null,
    "vtags": [],
    "makers": [],
-   "price": null,
+   "price": 28,
    "low": null,
    "paid": null,
    "releases": [],
@@ -6420,7 +6420,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794981900
+   "lastmod": 1795859280
   },
   {
    "id": "v3112",
@@ -6639,7 +6639,7 @@
     "guide": [],
     "vndb": "v68347"
    },
-   "lastmod": 1794033960
+   "lastmod": 1795858740
   },
   {
    "id": "b:3fe046c3-b1fb-8147-abc0-cd8913125a48",
@@ -6736,7 +6736,7 @@
    "hours": null,
    "vtags": [],
    "makers": [],
-   "price": null,
+   "price": 22,
    "low": null,
    "paid": null,
    "releases": [],
@@ -6756,7 +6756,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794982020
+   "lastmod": 1795859100
   },
   {
    "id": "b:3fe046c3-b1fb-81bb-b0af-e86f8c99d876",
@@ -8658,7 +8658,7 @@
    "title": "余烬列车",
    "subtitle": "",
    "released": "2026-12-11",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/a0774211dac804eabab209f194f7e949dfce2fe0/library_capsule_schinese_2x.jpg?t=1795815774",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/a0774211dac804eabab209f194f7e949dfce2fe0/library_capsule_schinese_2x.jpg?t=1795869782",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10049,7 +10049,7 @@
    "vote": null,
    "started": "2026-05-13",
    "finished": "",
-   "hours": 1.8,
+   "hours": 2.2,
    "vtags": [],
    "makers": [],
    "price": 36,
@@ -10072,7 +10072,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794785880
+   "lastmod": 1795913580
   },
   {
    "id": "v61597",
@@ -11624,7 +11624,7 @@
     "guide": [],
     "vndb": "v55620"
    },
-   "lastmod": 1792583160
+   "lastmod": 1795859220
   },
   {
    "id": "b:2c7046c3-b1fb-80cc-8238-d39e188ec591",
