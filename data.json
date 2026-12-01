@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:47:48.124Z",
+ "updated": "2026-12-01T09:15:02.199Z",
  "items": [
   {
    "id": "v19987",
@@ -10,11 +10,11 @@
    "subtitle": "大逆転裁判2 -成歩堂龍ノ介の覺悟-",
    "released": "2017-08-03",
    "cover": "https://t.vndb.org/cv.t/03/88203.jpg",
-   "status": "play",
+   "status": "done",
    "tags": [],
-   "vote": null,
+   "vote": 90,
    "started": "2026-11-27",
-   "finished": "",
+   "finished": "2026-11-30",
    "hours": null,
    "vtags": [
     {
@@ -72,7 +72,7 @@
     "guide": [],
     "vndb": "v19987"
    },
-   "lastmod": 1795785988
+   "lastmod": 1796022998
   },
   {
    "id": "v15125",
@@ -90,7 +90,7 @@
    "vote": 70,
    "started": "2026-11-03",
    "finished": "2026-11-27",
-   "hours": 25.9,
+   "hours": 27.6,
    "vtags": [
     {
      "name": "No Romance Plot",
@@ -179,7 +179,7 @@
     "guide": [],
     "vndb": "v15125"
    },
-   "lastmod": 1796002860
+   "lastmod": 1796024100
   },
   {
    "id": "v18334",
@@ -461,7 +461,7 @@
     ],
     "vndb": "v47009"
    },
-   "lastmod": 1795344628
+   "lastmod": 1796025660
   },
   {
    "id": "v70322",
@@ -1503,7 +1503,7 @@
    "vote": null,
    "started": "2026-06-27",
    "finished": "",
-   "hours": 2.6,
+   "hours": 3,
    "vtags": [
     {
      "name": "Protagonist with Voice Acting",
@@ -1565,7 +1565,7 @@
     "guide": [],
     "vndb": "v36067"
    },
-   "lastmod": 1794093060
+   "lastmod": 1796116080
   },
   {
    "id": "v17018",
@@ -3436,7 +3436,7 @@
    "title": "魔法少女ノ因習村",
    "subtitle": "",
    "released": "2026",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4717850/aab2d6232e9d74c3708050e1786f475f47fa7b3e/library_capsule_2x.jpg?t=1789891196",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4717850/aab2d6232e9d74c3708050e1786f475f47fa7b3e/library_capsule_2x.jpg?t=1796087535",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -6150,6 +6150,84 @@
    "lastmod": 1792737240
   },
   {
+   "id": "b:429046c3-b1fb-819f-b55f-d83770566894",
+   "sources": [
+    "b"
+   ],
+   "title": "逆转检察官1&2 御剑精选集",
+   "subtitle": "",
+   "released": "2024-09-05",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2401970/library_600x900_schinese_2x.jpg?t=1768864791",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 198,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/1-2-429046c3b1fb819fb55fd83770566894"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2401970/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1796116140
+  },
+  {
+   "id": "b:429046c3-b1fb-814b-b861-f1faaa2d0e1b",
+   "sources": [
+    "b"
+   ],
+   "title": "逆轉裁判456　王泥喜精選集",
+   "subtitle": "",
+   "released": "2024-01-24",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/library_600x900_schinese_2x.jpg?t=1791439477",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 248,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/456-429046c3b1fb814bb861f1faaa2d0e1b"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2187220/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1796116140
+  },
+  {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
    "sources": [
     "b"
@@ -7275,7 +7353,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795964640
+   "lastmod": 1796023980
   },
   {
    "id": "v62933",
@@ -8022,7 +8100,7 @@
    "title": "拾光拼途",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581900/ab1ee8d7d786e9e98ad9b6940d57a8c6ddfbd6e8/library_capsule_2x.jpg?t=1792508200",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4581900/ab1ee8d7d786e9e98ad9b6940d57a8c6ddfbd6e8/library_capsule_2x.jpg?t=1796019625",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8340,7 +8418,7 @@
    "title": "女神异闻录４ Revival",
    "subtitle": "",
    "released": "2027-02-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8770541e86163e33ffc246c54aa7edd975c81326/library_capsule_2x.jpg?t=1795750339",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8770541e86163e33ffc246c54aa7edd975c81326/library_capsule_2x.jpg?t=1796029730",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8736,7 +8814,7 @@
    "title": "少女与学院城",
    "subtitle": "",
    "released": "2026-01-15",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3639650/24cce5921f7fe7789b0b845bf7bd3009ea4b3a4a/library_capsule_schinese_2x.jpg?t=1793838883",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3639650/24cce5921f7fe7789b0b845bf7bd3009ea4b3a4a/library_capsule_schinese_2x.jpg?t=1796034108",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9847,7 +9925,7 @@
    "title": "Project OC",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489900/d569bcdb864420c83af3676f2cdaa6b033424f36/library_capsule_2x.jpg?t=1792486925",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489900/d569bcdb864420c83af3676f2cdaa6b033424f36/library_capsule_2x.jpg?t=1796096475",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10072,7 +10150,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795952280
+   "lastmod": 1796023980
   },
   {
    "id": "v61597",
@@ -10458,7 +10536,7 @@
    "vote": null,
    "started": "2026-03-26",
    "finished": "",
-   "hours": 36.6,
+   "hours": 37,
    "vtags": [],
    "makers": [],
    "price": 54,
@@ -10481,7 +10559,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794822120
+   "lastmod": 1796116080
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
@@ -12310,7 +12388,7 @@
    "title": "迷你舒适小屋：Lo-Fi",
    "subtitle": "",
    "released": "2025-03-30",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/7294458805c0c68af20882ca1d25fe8052a2a0b2/library_600x900_schinese_2x.jpg?t=1795496429",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511030/7294458805c0c68af20882ca1d25fe8052a2a0b2/library_600x900_schinese_2x.jpg?t=1796091704",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -13214,7 +13292,7 @@
    "title": "线条小狗：动物温泉",
    "subtitle": "",
    "released": "2025-05-14",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404470/282aa0c8d32330963bd2346200c4f65eb407c76a/library_600x900_schinese_2x.jpg?t=1793494538",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3404470/282aa0c8d32330963bd2346200c4f65eb407c76a/library_600x900_schinese_2x.jpg?t=1796004755",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -13425,7 +13503,7 @@
    "title": "林中女巫",
    "subtitle": "",
    "released": "2025-11-20",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425680/03e6a76a3887f38671b29cbdb856cfb40a0b6f13/library_capsule_schinese_2x.jpg?t=1795985116",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425680/03e6a76a3887f38671b29cbdb856cfb40a0b6f13/library_capsule_schinese_2x.jpg?t=1796020308",
    "status": "wish",
    "tags": [],
    "vote": null,
