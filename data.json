@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:15:02.199Z",
+ "updated": "2026-12-02T15:56:50.755Z",
  "items": [
   {
    "id": "v19987",
@@ -1415,7 +1415,7 @@
    "title": "圣灵家族",
    "subtitle": "アルカナ・ファミリア",
    "released": "2026-02-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532400/0201517f7a689d681fbf888f55e002bec7093852/library_600x900_schinese_2x.jpg?t=1774934024",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532400/0201517f7a689d681fbf888f55e002bec7093852/library_600x900_schinese_2x.jpg?t=1796187577",
    "status": "done",
    "tags": [],
    "vote": 80,
@@ -1503,7 +1503,7 @@
    "vote": null,
    "started": "2026-06-27",
    "finished": "",
-   "hours": 3,
+   "hours": 5,
    "vtags": [
     {
      "name": "Protagonist with Voice Acting",
@@ -1565,7 +1565,7 @@
     "guide": [],
     "vndb": "v36067"
    },
-   "lastmod": 1796116080
+   "lastmod": 1796226660
   },
   {
    "id": "v17018",
@@ -3105,7 +3105,7 @@
    "title": "心象演算",
    "subtitle": "Algorithm Prescription",
    "released": "2028",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3227510/391be041c8715c4ff7d11b791fa047f39e8df39c/library_capsule_schinese_2x.jpg?t=1777366988",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3227510/391be041c8715c4ff7d11b791fa047f39e8df39c/library_capsule_schinese_2x.jpg?t=1796202591",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -3435,7 +3435,7 @@
    ],
    "title": "魔法少女ノ因習村",
    "subtitle": "",
-   "released": "2026",
+   "released": "2027-04-27",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4717850/aab2d6232e9d74c3708050e1786f475f47fa7b3e/library_capsule_2x.jpg?t=1796087535",
    "status": "wish",
    "tags": [
@@ -3981,7 +3981,7 @@
    "title": "明治东京恋语",
    "subtitle": "明治東亰恋伽",
    "released": "2024-10-02",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779890/library_600x900_2x.jpg?t=1781846016",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2779890/library_600x900_2x.jpg?t=1796187535",
    "status": "wish",
    "tags": [
     "🎮想玩的ns"
@@ -5351,7 +5351,7 @@
    ],
    "title": "絢しき灯幻鏡のアリアス",
    "subtitle": "",
-   "released": "2027",
+   "released": "2027-05-27",
    "cover": "https://t.vndb.org/cv.t/89/145689.jpg",
    "status": "wish",
    "tags": [
@@ -5507,7 +5507,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795420680
+   "lastmod": 1796224260
   },
   {
    "id": "a:3c0046c3-b1fb-80c8-8c21-c093b2a144bc",
@@ -6430,7 +6430,7 @@
    "title": "恸哭幽光／CRYMELIGHT",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891160/da8e29b5d41a014268fa4a7fc514be3129c81dbe/library_capsule_2x.jpg?t=1795582204",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891160/da8e29b5d41a014268fa4a7fc514be3129c81dbe/library_capsule_2x.jpg?t=1796193178",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6558,7 +6558,7 @@
    "title": "The Artisan of Glimmith",
    "subtitle": "",
    "released": "2026-03-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/9d0ccdc81da054861a5bb0485adb17066b4248e4/library_capsule_2x.jpg?t=1795810433",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/9d0ccdc81da054861a5bb0485adb17066b4248e4/library_capsule_2x.jpg?t=1796143317",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8619,7 +8619,7 @@
    "title": "MoonHack",
    "subtitle": "",
    "released": "2027",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1795070549",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1796174310",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9443,7 +9443,7 @@
    "title": "扫雷：次世代（Minesweeper: Next-Gen）",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453540/2e366b5b890f6ef2849f29af18faffe1585e7b9c/library_capsule_schinese_2x.jpg?t=1794558713",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453540/2e366b5b890f6ef2849f29af18faffe1585e7b9c/library_capsule_schinese_2x.jpg?t=1796126792",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9684,7 +9684,7 @@
    "title": "图书管理员：整理魔法图书馆吧！",
    "subtitle": "",
    "released": "2026-04-30",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197610/4a1e8d570aeb5ad36cd9da0bf6f5bfb48e7ca0af/library_capsule_2x.jpg?t=1777553917",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197610/4a1e8d570aeb5ad36cd9da0bf6f5bfb48e7ca0af/library_capsule_2x.jpg?t=1796205840",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -10160,7 +10160,7 @@
    "title": "神明也没猜到结局",
    "subtitle": "",
    "released": "2026-04-15",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017820/a619fdccd4b520f3490f94d8b2ac81927f09379d/library_capsule_schinese_2x.jpg?t=1794913265",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017820/a619fdccd4b520f3490f94d8b2ac81927f09379d/library_capsule_schinese_2x.jpg?t=1796196644",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -13671,7 +13671,7 @@
    "title": "放松时光：与你共享Lo-Fi故事",
    "subtitle": "",
    "released": "2025-11-16",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/1b5ad8544076c2db8ba8810f79737575fef28191/library_capsule_schinese_2x.jpg?t=1794038264",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/1b5ad8544076c2db8ba8810f79737575fef28191/library_capsule_schinese_2x.jpg?t=1796201229",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -15149,7 +15149,7 @@
    "title": "这个座位有人坐吗?",
    "subtitle": "",
    "released": "2025-08-07",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035120/6ac6c77ffdcbe7714ba04ad557d505388c8693ed/library_600x900_2x.jpg?t=1788003300",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3035120/6ac6c77ffdcbe7714ba04ad557d505388c8693ed/library_600x900_2x.jpg?t=1796163241",
    "status": "done",
    "tags": [],
    "vote": null,
