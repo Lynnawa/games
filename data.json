@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:27:47.273Z",
+ "updated": "2026-12-07T01:43:05.854Z",
  "items": [
   {
    "id": "v19987",
@@ -2045,7 +2045,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Cupid-Parasite-3ec046c3b1fb80449ecdf6623e4f5b38"
+      "url": "https://app.notion.com/p/3ec046c3b1fb80449ecdf6623e4f5b38"
      }
     ],
     "store": [
@@ -2063,7 +2063,7 @@
     ],
     "vndb": "v25912"
    },
-   "lastmod": 1795705740
+   "lastmod": 1796560380
   },
   {
    "id": "v46186",
@@ -8619,7 +8619,7 @@
    "title": "MoonHack",
    "subtitle": "",
    "released": "2027",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1796375864",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1796606469",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8736,7 +8736,7 @@
    "title": "余烬列车",
    "subtitle": "",
    "released": "2026-12-11",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/a0774211dac804eabab209f194f7e949dfce2fe0/library_capsule_schinese_2x.jpg?t=1796242677",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/a0774211dac804eabab209f194f7e949dfce2fe0/library_capsule_schinese_2x.jpg?t=1796574527",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9242,7 +9242,7 @@
     "b",
     "c"
    ],
-   "title": "鲁特里一家死了（The Roottrees are Dead）",
+   "title": "鲁特里一家死了",
    "subtitle": "",
    "released": "2025-01-15",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2754380/1bb2997f4d37b770a47a2d1bf51176211d961330/library_capsule_schinese_2x.jpg?t=1794329063",
@@ -9262,7 +9262,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/The-Roottrees-are-Dead-3f5046c3b1fb80738bbfc471c95be94a"
+      "url": "https://app.notion.com/p/3f5046c3b1fb80738bbfc471c95be94a"
      }
     ],
     "store": [
@@ -9274,7 +9274,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794460380
+   "lastmod": 1796560320
   },
   {
    "id": "b:375046c3-b1fb-8073-998a-feef06c1127f",
@@ -10527,7 +10527,7 @@
     "b",
     "c"
    ],
-   "title": "鼠织小家 Squeakross: Home Squeak Home",
+   "title": "鼠织小家",
    "subtitle": "",
    "released": "2025-06-07",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2871440/13c76a8ec492cc4970aa8bccd849fcd6bdf272a7/library_600x900_schinese_2x.jpg?t=1789677798",
@@ -10547,7 +10547,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Squeakross-Home-Squeak-Home-3f5046c3b1fb805da5e9cadf50c7c624"
+      "url": "https://app.notion.com/p/3f5046c3b1fb805da5e9cadf50c7c624"
      }
     ],
     "store": [
@@ -10559,7 +10559,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796116080
+   "lastmod": 1796560380
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
@@ -12025,7 +12025,7 @@
     "b",
     "c"
    ],
-   "title": "数算箱题 Arithmetic",
+   "title": "数算箱题",
    "subtitle": "",
    "released": "2025-02-17",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3500640/24f2e13e41cec8c70b691c1eb7f6a82fbca7ad61/library_600x900_2x.jpg?t=1740009542",
@@ -12045,7 +12045,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Arithmetic-3f5046c3b1fb8080b6d2e304be79b5cc"
+      "url": "https://app.notion.com/p/3f5046c3b1fb8080b6d2e304be79b5cc"
      }
     ],
     "store": [
@@ -12057,7 +12057,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794460200
+   "lastmod": 1796560380
   },
   {
    "id": "b:2b5046c3-b1fb-80b1-af7e-dc966a310427",
@@ -12065,7 +12065,7 @@
     "b",
     "c"
    ],
-   "title": "免费游戏 THE GAME FOR FREE",
+   "title": "免费游戏",
    "subtitle": "",
    "released": "2025-10-22",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2475550/366628465858728c4ea6a9f9d8b30fad129b54e5/library_capsule_2x.jpg?t=1763130228",
@@ -12085,7 +12085,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/THE-GAME-FOR-FREE-3f5046c3b1fb80cd8e58cff470b25422"
+      "url": "https://app.notion.com/p/3f5046c3b1fb80cd8e58cff470b25422"
      }
     ],
     "store": [
@@ -12097,7 +12097,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793977440
+   "lastmod": 1796560380
   },
   {
    "id": "b:2b5046c3-b1fb-8031-a343-d6ec48b66d22",
@@ -12465,7 +12465,7 @@
     "b",
     "c"
    ],
-   "title": "蒜什么建造师 Garlic Builder",
+   "title": "蒜什么建造师",
    "subtitle": "",
    "released": "2024-01-12",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512920/library_600x900_schinese_2x.jpg?t=1796371684",
@@ -12485,7 +12485,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Garlic-Builder-3f5046c3b1fb807b9953c541d826cdb8"
+      "url": "https://app.notion.com/p/3f5046c3b1fb807b9953c541d826cdb8"
      }
     ],
     "store": [
@@ -12497,7 +12497,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794460200
+   "lastmod": 1796560380
   },
   {
    "id": "b:2b5046c3-b1fb-80de-be94-f4b7f94133ef",
@@ -14100,7 +14100,7 @@
     "b",
     "c"
    ],
-   "title": "内饭盒 inbento",
+   "title": "内饭盒",
    "subtitle": "",
    "released": "2019-09-03",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1567440/library_600x900_2x.jpg?t=1788161921",
@@ -14120,7 +14120,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/inbento-3f5046c3b1fb80faa11ef11a913ceaea"
+      "url": "https://app.notion.com/p/3f5046c3b1fb80faa11ef11a913ceaea"
      }
     ],
     "store": [
@@ -14132,7 +14132,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793977440
+   "lastmod": 1796560380
   },
   {
    "id": "b:2a1046c3-b1fb-805a-a0e8-c1b5f7b23021",
@@ -14297,7 +14297,7 @@
     "b",
     "c"
    ],
-   "title": "甜甜圈都市 Donut County",
+   "title": "甜甜圈都市",
    "subtitle": "",
    "released": "2018-08-28",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/702670/library_600x900_2x.jpg?t=1729099497",
@@ -14317,7 +14317,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Donut-County-3f5046c3b1fb806587e0c3f3e8c265c2"
+      "url": "https://app.notion.com/p/3f5046c3b1fb806587e0c3f3e8c265c2"
      }
     ],
     "store": [
@@ -14329,7 +14329,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793977440
+   "lastmod": 1796560860
   },
   {
    "id": "b:2a1046c3-b1fb-805c-a3d2-c25a652e688a",
@@ -14973,7 +14973,7 @@
     "b",
     "c"
    ],
-   "title": "往左一点 A Little to the Left withDLC",
+   "title": "往左一点 with DLC",
    "subtitle": "",
    "released": "2022-11-08",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1629520/library_600x900_2x.jpg?t=1794218420",
@@ -14993,7 +14993,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/A-Little-to-the-Left-withDLC-3f5046c3b1fb8090bd56dd7661df3344"
+      "url": "https://app.notion.com/p/with-DLC-3f5046c3b1fb8090bd56dd7661df3344"
      }
     ],
     "store": [
@@ -15005,7 +15005,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794822120
+   "lastmod": 1796560320
   },
   {
    "id": "v5916",
@@ -15764,7 +15764,7 @@
     "b",
     "c"
    ],
-   "title": "小猫换装  Kitten's Wardrobe",
+   "title": "小猫换装",
    "subtitle": "",
    "released": "2024-07-15",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2571400/f69ef9971456972e1de8ff702a453335bb02c6a8/library_capsule_schinese_2x.jpg?t=1770708957",
@@ -15784,7 +15784,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Kitten-s-Wardrobe-3f5046c3b1fb80d19f2dd9192ff1c5f9"
+      "url": "https://app.notion.com/p/3f5046c3b1fb80d19f2dd9192ff1c5f9"
      }
     ],
     "store": [
@@ -15796,7 +15796,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793977440
+   "lastmod": 1796560380
   },
   {
    "id": "v58305",
