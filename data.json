@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:40:02.713Z",
+ "updated": "2026-12-09T04:33:01.473Z",
  "items": [
   {
    "id": "v19987",
@@ -302,7 +302,7 @@
    ],
    "makers": [],
    "price": 68,
-   "low": null,
+   "low": 68.7,
    "paid": null,
    "releases": [],
    "links": {
@@ -321,7 +321,7 @@
     "guide": [],
     "vndb": "v7014"
    },
-   "lastmod": 1795528035
+   "lastmod": 1796740080
   },
   {
    "id": "v711",
@@ -360,7 +360,7 @@
    ],
    "makers": [],
    "price": 148,
-   "low": null,
+   "low": 233.31,
    "paid": null,
    "releases": [],
    "links": {
@@ -379,7 +379,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1795851960
+   "lastmod": 1796740080
   },
   {
    "id": "v47009",
@@ -1126,7 +1126,7 @@
     }
    ],
    "makers": [],
-   "price": null,
+   "price": 22,
    "low": 17.6,
    "paid": null,
    "releases": [
@@ -1170,7 +1170,7 @@
     "guide": [],
     "vndb": "v63847"
    },
-   "lastmod": 1795953300
+   "lastmod": 1796740380
   },
   {
    "id": "v11093",
@@ -2503,7 +2503,7 @@
    "title": "梦灯花",
    "subtitle": "",
    "released": "2023-11-28",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/library_600x900_schinese_2x.jpg?t=1794983145",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/library_600x900_schinese_2x.jpg?t=1796790313",
    "status": "done",
    "tags": [],
    "vote": 70,
@@ -2788,7 +2788,7 @@
     "guide": [],
     "vndb": "v59728"
    },
-   "lastmod": 1795858920
+   "lastmod": 1796739120
   },
   {
    "id": "v34743",
@@ -3142,7 +3142,7 @@
     "guide": [],
     "vndb": "v62258"
    },
-   "lastmod": 1794033960
+   "lastmod": 1796739120
   },
   {
    "id": "v62417",
@@ -3248,7 +3248,7 @@
    "title": "ICONOLOGY",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822170/63a2ce5f308948f45ed158ccd04a8b3f3719ec92/library_capsule_2x.jpg?t=1795165795",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822170/63a2ce5f308948f45ed158ccd04a8b3f3719ec92/library_capsule_2x.jpg?t=1796781614",
    "status": "wish",
    "tags": [
     "VNDB愿望单",
@@ -3521,7 +3521,7 @@
     "guide": [],
     "vndb": "v60213"
    },
-   "lastmod": 1795858680
+   "lastmod": 1796739600
   },
   {
    "id": "v63706",
@@ -3563,7 +3563,7 @@
     "guide": [],
     "vndb": "v63706"
    },
-   "lastmod": 1794831240
+   "lastmod": 1796739120
   },
   {
    "id": "v32555",
@@ -3722,7 +3722,7 @@
     "guide": [],
     "vndb": "v54131"
    },
-   "lastmod": 1791351816
+   "lastmod": 1796739120
   },
   {
    "id": "v23393",
@@ -6555,7 +6555,7 @@
    "sources": [
     "b"
    ],
-   "title": "The Artisan of Glimmith",
+   "title": "格里米斯工匠　The Artisan of Glimmith",
    "subtitle": "",
    "released": "2026-03-17",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/9d0ccdc81da054861a5bb0485adb17066b4248e4/library_capsule_2x.jpg?t=1796143317",
@@ -6568,7 +6568,7 @@
    "vtags": [],
    "makers": [],
    "price": 52,
-   "low": 39,
+   "low": 35.1,
    "paid": null,
    "releases": [],
    "links": {
@@ -6587,7 +6587,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794033960
+   "lastmod": 1796740800
   },
   {
    "id": "v69320",
@@ -6912,7 +6912,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793511000
+   "lastmod": 1796739120
   },
   {
    "id": "b:3f6046c3-b1fb-813b-bf9c-ff6a30993765",
@@ -7039,7 +7039,7 @@
    "title": "针影裁梦",
    "subtitle": "",
    "released": "2026-09-21",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/67bf95692d6ae233c5bce44251f815d69f73cc55/library_capsule_schinese_2x.jpg?t=1796307568",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/67bf95692d6ae233c5bce44251f815d69f73cc55/library_capsule_schinese_2x.jpg?t=1796732691",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7714,7 +7714,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784226420
+   "lastmod": 1796739600
   },
   {
    "id": "b:39f046c3-b1fb-80f1-87b8-e31d131ef758",
@@ -7902,7 +7902,7 @@
     "guide": [],
     "vndb": "v11179"
    },
-   "lastmod": 1790857500
+   "lastmod": 1796739060
   },
   {
    "id": "v7803",
@@ -8418,7 +8418,7 @@
    "title": "女神异闻录４ Revival",
    "subtitle": "",
    "released": "2027-02-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8770541e86163e33ffc246c54aa7edd975c81326/library_capsule_2x.jpg?t=1796608394",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8770541e86163e33ffc246c54aa7edd975c81326/library_capsule_2x.jpg?t=1796774856",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8619,7 +8619,7 @@
    "title": "MoonHack",
    "subtitle": "",
    "released": "2027",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1796606469",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1796721262",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8736,7 +8736,7 @@
    "title": "余烬列车",
    "subtitle": "",
    "released": "2026-12-11",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/a0774211dac804eabab209f194f7e949dfce2fe0/library_capsule_schinese_2x.jpg?t=1796574527",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/a0774211dac804eabab209f194f7e949dfce2fe0/library_capsule_schinese_2x.jpg?t=1796752187",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9673,7 +9673,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1792646520
+   "lastmod": 1796740740
   },
   {
    "id": "b:374046c3-b1fb-805e-aed4-c80bef442c83",
@@ -10356,7 +10356,7 @@
    "title": "BitterSweet: 偵探茶會",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453780/library_600x900_2x.jpg?t=1769078751",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453780/library_600x900_2x.jpg?t=1796777630",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10727,7 +10727,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1783705380
+   "lastmod": 1796739120
   },
   {
    "id": "v63019",
@@ -10817,7 +10817,7 @@
     "guide": [],
     "vndb": "v52162"
    },
-   "lastmod": 1794830640
+   "lastmod": 1796739540
   },
   {
    "id": "b:303046c3-b1fb-80ad-a074-d34beadd56b6",
@@ -12628,7 +12628,7 @@
    "title": "Wallpaper Engine",
    "subtitle": "",
    "released": "2018-11-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/library_600x900_schinese_2x.jpg?t=1779452230",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/library_600x900_schinese_2x.jpg?t=1796771493",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -13671,7 +13671,7 @@
    "title": "放松时光：与你共享Lo-Fi故事",
    "subtitle": "",
    "released": "2025-11-16",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/1b5ad8544076c2db8ba8810f79737575fef28191/library_capsule_schinese_2x.jpg?t=1796711341",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/1b5ad8544076c2db8ba8810f79737575fef28191/library_capsule_schinese_2x.jpg?t=1796722089",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -14053,7 +14053,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784227680
+   "lastmod": 1796739120
   },
   {
    "id": "v50880",
