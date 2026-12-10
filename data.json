@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:33:01.473Z",
+ "updated": "2026-12-10T08:43:54.822Z",
  "items": [
   {
    "id": "v19987",
@@ -3247,7 +3247,7 @@
    ],
    "title": "ICONOLOGY",
    "subtitle": "",
-   "released": "TBA",
+   "released": "2027",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822170/63a2ce5f308948f45ed158ccd04a8b3f3719ec92/library_capsule_2x.jpg?t=1796781614",
    "status": "wish",
    "tags": [
@@ -3258,7 +3258,13 @@
    "started": "",
    "finished": "",
    "hours": null,
-   "vtags": [],
+   "vtags": [
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
    "makers": [],
    "price": null,
    "low": null,
@@ -3280,7 +3286,7 @@
     "guide": [],
     "vndb": "v69402"
    },
-   "lastmod": 1792582740
+   "lastmod": 1796874180
   },
   {
    "id": "v55357",
@@ -6150,6 +6156,45 @@
    "lastmod": 1792737240
   },
   {
+   "id": "b:432046c3-b1fb-8118-aacb-f0b18fb0a16f",
+   "sources": [
+    "b"
+   ],
+   "title": "Stuck On Me",
+   "subtitle": "",
+   "released": "2026-12-10",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1796754845",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Stuck-On-Me-432046c3b1fb8118aacbf0b18fb0a16f"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5589670/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1796891940
+  },
+  {
    "id": "b:429046c3-b1fb-819f-b55f-d83770566894",
    "sources": [
     "b"
@@ -7402,7 +7447,7 @@
    "title": "欢迎来到魔王城",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357950/a23c549a2c29482dd9c3949c2a25665a0ed91db2/library_capsule_schinese_2x.jpg?t=1781507200",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357950/a23c549a2c29482dd9c3949c2a25665a0ed91db2/library_capsule_schinese_2x.jpg?t=1796868945",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9673,7 +9718,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796740740
+   "lastmod": 1796874180
   },
   {
    "id": "b:374046c3-b1fb-805e-aed4-c80bef442c83",
@@ -13503,7 +13548,7 @@
    "title": "林中女巫",
    "subtitle": "",
    "released": "2025-11-20",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425680/03e6a76a3887f38671b29cbdb856cfb40a0b6f13/library_capsule_schinese_2x.jpg?t=1796020308",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425680/03e6a76a3887f38671b29cbdb856cfb40a0b6f13/library_capsule_schinese_2x.jpg?t=1796890089",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -15228,7 +15273,7 @@
    "title": "我的恋爱逃生攻略",
    "subtitle": "",
    "released": "2025-10-13",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389200/b66d6295fbb3ca0d5d457d56310023f808c5fa73/library_capsule_schinese_2x.jpg?t=1780653107",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3389200/b66d6295fbb3ca0d5d457d56310023f808c5fa73/library_capsule_schinese_2x.jpg?t=1796888358",
    "status": "wish",
    "tags": [],
    "vote": null,
