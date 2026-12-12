@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:59:12.434Z",
+ "updated": "2026-12-12T10:25:48.980Z",
  "items": [
   {
    "id": "v19987",
@@ -6156,6 +6156,396 @@
    "lastmod": 1792737240
   },
   {
+   "id": "b:434046c3-b1fb-8190-ab88-f0dc5542d3dd",
+   "sources": [
+    "b"
+   ],
+   "title": "Ace Attorney: Next Chapter",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/118ab619d2f12eab439daf228c9f29471203be11/library_capsule_2x.jpg?t=1796977624",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Ace-Attorney-Next-Chapter-434046c3b1fb8190ab88f0dc5542d3dd"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5785190/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-813b-aef1-df56ce806de3",
+   "sources": [
+    "b"
+   ],
+   "title": "Danganronpa 2: Goodbye Despair",
+   "subtitle": "",
+   "released": "2016-04-18",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413420/library_600x900_tchinese_2x.jpg?t=1781085654",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 68,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Danganronpa-2-Goodbye-Despair-434046c3b1fb813baef1df56ce806de3"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/413420/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-8186-b7c5-d5054193975b",
+   "sources": [
+    "b"
+   ],
+   "title": "新枪弹辩驳V3 大家自相残杀的新学期",
+   "subtitle": "",
+   "released": "2017-09-25",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/567640/library_600x900_tchinese_2x.jpg?t=1750134757",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 200,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/V3-434046c3b1fb8186b7c5d5054193975b"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/567640/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-81a8-a347-ef97dda516c1",
+   "sources": [
+    "b"
+   ],
+   "title": "数独追凶",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094840/a401420cfdd23dcac90bfc10eee7554e6b6695f5/library_capsule_schinese_2x.jpg?t=1791621132",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/434046c3b1fb81a8a347ef97dda516c1"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5094840/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-8110-9f6a-c0fde4cd17de",
+   "sources": [
+    "b"
+   ],
+   "title": "雷顿教授与蒸汽新世界",
+   "subtitle": "",
+   "released": "2026-12-09",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1796829310",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 268,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/434046c3b1fb81109f6ac0fde4cd17de"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3384600/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-81b7-9951-c787c9a01293",
+   "sources": [
+    "b"
+   ],
+   "title": "囚者琥珀",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352630/697db7e0e4e998c6840b40f415a1f3a5009937f4/library_capsule_schinese_2x.jpg?t=1796877694",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/434046c3b1fb81b79951c787c9a01293"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5352630/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-81a3-962e-d23dc801f987",
+   "sources": [
+    "b"
+   ],
+   "title": "Red Rebellion",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114160/d7454c4999f9cbef8ba6d070d46ae5fc354b83fb/library_600x900_2x.jpg?t=1787599914",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Red-Rebellion-434046c3b1fb81a3962ed23dc801f987"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2114160/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-818e-beb1-cf7dad24009a",
+   "sources": [
+    "b"
+   ],
+   "title": "爱，死亡和小猪",
+   "subtitle": "",
+   "released": "2025-10-13",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1386750/ea5f9b0facf73f280ba7b33350802f72549f9b51/library_capsule_schinese_2x.jpg?t=1788521860",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 54,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/434046c3b1fb818ebeb1cf7dad24009a"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1386750/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-81aa-a572-eed78df26f1a",
+   "sources": [
+    "b"
+   ],
+   "title": "Lost in Play",
+   "subtitle": "",
+   "released": "2022-08-10",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328840/library_600x900_2x.jpg?t=1796927510",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 72,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Lost-in-Play-434046c3b1fb81aaa572eed78df26f1a"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1328840/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
+   "id": "b:434046c3-b1fb-810a-a635-d1be817dc6c0",
+   "sources": [
+    "b"
+   ],
+   "title": "The Thief, the Witch, the Toad, and the Mushroom.",
+   "subtitle": "",
+   "released": "2024-03-22",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233770/library_600x900_2x.jpg?t=1795837508",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/The-Thief-the-Witch-the-Toad-and-the-Mushroom-434046c3b1fb810aa635d1be817dc6c0"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2233770/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797070860
+  },
+  {
    "id": "b:432046c3-b1fb-8118-aacb-f0b18fb0a16f",
    "sources": [
     "b"
@@ -6928,7 +7318,7 @@
    "title": "言葉遠征 ~~日语学习RPG~~",
    "subtitle": "",
    "released": "2026-09-25",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230220/ad96e98438b4e4c7dd5028b1dced3a2ed5cb0c56/library_capsule_schinese_2x.jpg?t=1793717563",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230220/ad96e98438b4e4c7dd5028b1dced3a2ed5cb0c56/library_capsule_schinese_2x.jpg?t=1797067279",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10362,7 +10752,7 @@
    "title": "井域：喀洛之血",
    "subtitle": "",
    "released": "2026-08-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2648900/f00538cd966236ecc209a4f33dcdc37977b0e42a/library_capsule_schinese_2x.jpg?t=1787020198",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2648900/f00538cd966236ecc209a4f33dcdc37977b0e42a/library_capsule_schinese_2x.jpg?t=1797001205",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10644,7 +11034,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1796993700
   },
   {
    "id": "b:30d046c3-b1fb-8095-9d7c-c8b4ce08fbaf",
@@ -11256,7 +11646,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1796993400
   },
   {
    "id": "b:2ef046c3-b1fb-80fb-bf9d-fb7309e01296",
@@ -11755,7 +12145,7 @@
     "b",
     "c"
    ],
-   "title": "There Is No Game: Wrong Dimension",
+   "title": "根本没有游戏",
    "subtitle": "",
    "released": "2020-08-06",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240210/library_600x900.jpg?t=1728289933",
@@ -11775,7 +12165,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/There-Is-No-Game-Wrong-Dimension-3f5046c3b1fb8092af33e0a8837ec040"
+      "url": "https://app.notion.com/p/3f5046c3b1fb8092af33e0a8837ec040"
      }
     ],
     "store": [
@@ -11787,7 +12177,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993700
   },
   {
    "id": "b:2c7046c3-b1fb-803a-9ade-e628ee134e70",
@@ -11905,7 +12295,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1796992860
   },
   {
    "id": "b:2c1046c3-b1fb-80f5-a340-e74734136784",
@@ -11945,7 +12335,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993700
   },
   {
    "id": "b:2c1046c3-b1fb-8041-b1e9-c92077055429",
@@ -12102,7 +12492,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971080
+   "lastmod": 1796992620
   },
   {
    "id": "b:2b5046c3-b1fb-80b1-af7e-dc966a310427",
@@ -12142,7 +12532,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992680
   },
   {
    "id": "b:2b5046c3-b1fb-8031-a343-d6ec48b66d22",
@@ -12182,7 +12572,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992980
   },
   {
    "id": "b:2b5046c3-b1fb-802b-b8df-e0f6421c1415",
@@ -12222,7 +12612,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993400
   },
   {
    "id": "b:2b5046c3-b1fb-8017-a332-dacef3f48560",
@@ -12262,7 +12652,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992560
   },
   {
    "id": "b:2b5046c3-b1fb-8014-bd48-fc811750551f",
@@ -12302,7 +12692,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992560
   },
   {
    "id": "b:2b5046c3-b1fb-80f5-8cbf-d53cbc28557b",
@@ -12342,7 +12732,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971320
+   "lastmod": 1796992980
   },
   {
    "id": "b:2b5046c3-b1fb-8048-bba4-fb9e715fcd68",
@@ -12382,7 +12772,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1796992560
   },
   {
    "id": "b:2b5046c3-b1fb-801e-801d-f707c88124d7",
@@ -12422,7 +12812,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993580
   },
   {
    "id": "b:2b5046c3-b1fb-80a2-93f8-e5c3812c5b6a",
@@ -12502,7 +12892,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992860
   },
   {
    "id": "b:2b5046c3-b1fb-804a-8bdf-eb60a38c846c",
@@ -12550,7 +12940,7 @@
     "b",
     "c"
    ],
-   "title": "The Last Campfire",
+   "title": "最后的篝火",
    "subtitle": "",
    "released": "2021-10-07",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990630/library_600x900_2x.jpg?t=1725272727",
@@ -12570,7 +12960,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/The-Last-Campfire-3f5046c3b1fb80af8384c72c2d0c6327"
+      "url": "https://app.notion.com/p/3f5046c3b1fb80af8384c72c2d0c6327"
      }
     ],
     "store": [
@@ -12582,7 +12972,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992980
   },
   {
    "id": "b:2b5046c3-b1fb-8061-a5dd-ef7e7ce9f3c0",
@@ -12662,7 +13052,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993580
   },
   {
    "id": "b:2b5046c3-b1fb-8067-a7f9-eb8ae792fe15",
@@ -12702,7 +13092,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1796993520
   },
   {
    "id": "b:2b5046c3-b1fb-8006-b23a-ca62884bbc72",
@@ -13824,7 +14214,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1796992800
   },
   {
    "id": "b:2a5046c3-b1fb-8049-9850-c9cf42aed144",
@@ -13903,7 +14293,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993640
   },
   {
    "id": "b:2a1046c3-b1fb-80cc-9bb7-ec0ff2b5273e",
@@ -14177,7 +14567,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993460
   },
   {
    "id": "b:2a1046c3-b1fb-805a-a0e8-c1b5f7b23021",
@@ -14635,7 +15025,7 @@
    "title": "密室逃脱模拟器",
    "subtitle": "",
    "released": "2021-10-19",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/library_600x900_2x.jpg?t=1795254692",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/library_600x900_2x.jpg?t=1797029606",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -14704,7 +15094,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796992920
   },
   {
    "id": "v27058",
@@ -15223,7 +15613,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1796993160
   },
   {
    "id": "b:2a1046c3-b1fb-8031-b9fb-d32e3097cd18",
@@ -15231,7 +15621,7 @@
     "b",
     "c"
    ],
-   "title": "LEGO® Builder's Journey",
+   "title": "LEGO® 建造者之旅",
    "subtitle": "",
    "released": "2021-06-22",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1544360/library_600x900_2x.jpg?t=1768472865",
@@ -15251,7 +15641,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/LEGO-Builder-s-Journey-3f5046c3b1fb805fbf1be960bc3ef3b5"
+      "url": "https://app.notion.com/p/LEGO-3f5046c3b1fb805fbf1be960bc3ef3b5"
      }
     ],
     "store": [
@@ -15263,7 +15653,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979300
+   "lastmod": 1796992800
   },
   {
    "id": "v54856",
