@@ -1,96 +1,23 @@
 {
- "updated": "2026-12-12T10:25:48.980Z",
+ "updated": "2026-12-13T08:23:13.271Z",
  "items": [
   {
    "id": "v19987",
-   "sources": [
-    "vndb"
-   ],
-   "title": "大逆转裁判 2 －成步堂龙之介的觉悟－",
-   "subtitle": "大逆転裁判2 -成歩堂龍ノ介の覺悟-",
-   "released": "2017-08-03",
-   "cover": "https://t.vndb.org/cv.t/03/88203.jpg",
-   "status": "done",
-   "tags": [],
-   "vote": 90,
-   "started": "2026-11-27",
-   "finished": "2026-11-30",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Romance Plot",
-     "zh": "无恋爱剧情",
-     "color": "#43fa00"
-    },
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Past Japan",
-     "zh": "过去日本",
-     "color": "#00eeff"
-    }
-   ],
-   "makers": [],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r79408",
-     "status": 2,
-     "title": "Dai Gyakuten Saiban 1 & 2 -Naruhodo Ryunosuke no Bouken to Kakugo-",
-     "released": "2021-07-29",
-     "platforms": [
-      "win"
-     ],
-     "langs": [
-      "en",
-      "ja"
-     ],
-     "links": []
-    },
-    {
-     "id": "r82102",
-     "status": 2,
-     "title": "Da Nizhuan Caipan 1 & 2: Naruhodou Ryuunosuke de Maoxian yu Juewu",
-     "released": "2021-08-12",
-     "platforms": [
-      "win"
-     ],
-     "langs": [
-      "zh-Hans"
-     ],
-     "links": []
-    }
-   ],
-   "links": {
-    "notion": [],
-    "store": [],
-    "guide": [],
-    "vndb": "v19987"
-   },
-   "lastmod": 1796022998
-  },
-  {
-   "id": "v15125",
    "sources": [
     "vndb",
     "b",
     "c"
    ],
-   "title": "大逆转裁判 －成步堂龙之介的冒险－",
-   "subtitle": "大逆転裁判 ‐成歩堂龍ノ介の冒険‐",
+   "title": "大逆转裁判 2 －成步堂龙之介的觉悟－",
+   "subtitle": "大逆転裁判2 -成歩堂龍ノ介の覺悟-",
    "released": "2021-07-27",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158850/library_600x900_2x.jpg?t=1787717414",
    "status": "done",
    "tags": [],
-   "vote": 70,
-   "started": "2026-11-03",
-   "finished": "2026-11-27",
-   "hours": 27.6,
+   "vote": 90,
+   "started": "2026-11-27",
+   "finished": "2026-11-30",
+   "hours": 12.2,
    "vtags": [
     {
      "name": "No Romance Plot",
@@ -114,24 +41,6 @@
    "paid": 101.92,
    "releases": [
     {
-     "id": "r82102",
-     "status": 2,
-     "title": "Da Nizhuan Caipan 1 & 2: Naruhodou Ryuunosuke de Maoxian yu Juewu",
-     "released": "2021-08-12",
-     "platforms": [
-      "win"
-     ],
-     "langs": [
-      "zh-Hans"
-     ],
-     "links": [
-      {
-       "label": "Official website",
-       "url": "https://keylol.com/t739899-1-1"
-      }
-     ]
-    },
-    {
      "id": "r79408",
      "status": 2,
      "title": "Dai Gyakuten Saiban 1 & 2 -Naruhodo Ryunosuke no Bouken to Kakugo-",
@@ -143,31 +52,27 @@
       "en",
       "ja"
      ],
-     "links": [
-      {
-       "label": "Official website",
-       "url": "https://www.ace-attorney.com/great1-2/uk/"
-      },
-      {
-       "label": "ErogameScape",
-       "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=34802"
-      },
-      {
-       "label": "Steam",
-       "url": "https://store.steampowered.com/app/1158850/"
-      },
-      {
-       "label": "SteamDB",
-       "url": "https://steamdb.info/app/1158850/info/"
-      }
-     ]
+     "links": []
+    },
+    {
+     "id": "r82102",
+     "status": 2,
+     "title": "Da Nizhuan Caipan 1 & 2: Naruhodou Ryuunosuke de Maoxian yu Juewu",
+     "released": "2021-08-12",
+     "platforms": [
+      "win"
+     ],
+     "langs": [
+      "zh-Hans"
+     ],
+     "links": []
     }
    ],
    "links": {
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/40d046c3b1fb80c8af4ff69e53f06d9e"
+      "url": "https://app.notion.com/p/2-434046c3b1fb80f9a877f42e87e20068"
      }
     ],
     "store": [
@@ -177,19 +82,20 @@
      }
     ],
     "guide": [],
-    "vndb": "v15125"
+    "vndb": "v19987"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797091200
   },
   {
    "id": "v18334",
    "sources": [
-    "vndb"
+    "vndb",
+    "b"
    ],
    "title": "新枪弹辩驳V3 大家自相残杀的新学期",
    "subtitle": "ニューダンガンロンパV3 みんなのコロシアイ新学期",
-   "released": "2017-01-12",
-   "cover": "https://t.vndb.org/cv.t/18/75818.jpg",
+   "released": "2017-09-25",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/567640/library_600x900_tchinese_2x.jpg?t=1750134757",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -211,27 +117,38 @@
     }
    ],
    "makers": [],
-   "price": null,
+   "price": 200,
    "low": null,
    "paid": null,
    "releases": [],
    "links": {
-    "notion": [],
-    "store": [],
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/V3-434046c3b1fb8186b7c5d5054193975b"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/567640/"
+     }
+    ],
     "guide": [],
     "vndb": "v18334"
    },
-   "lastmod": 1795528042
+   "lastmod": 1797147180
   },
   {
    "id": "v7679",
    "sources": [
-    "vndb"
+    "vndb",
+    "b"
    ],
    "title": "超级弹丸论破2 再见绝望学园",
    "subtitle": "スーパーダンガンロンパ2 さよなら絶望学園",
-   "released": "2012-07-26",
-   "cover": "https://t.vndb.org/cv.t/10/75810.jpg",
+   "released": "2016-04-18",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413420/library_600x900_tchinese_2x.jpg?t=1781085654",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -258,17 +175,27 @@
     }
    ],
    "makers": [],
-   "price": null,
+   "price": 68,
    "low": null,
    "paid": null,
    "releases": [],
    "links": {
-    "notion": [],
-    "store": [],
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/2-434046c3b1fb813baef1df56ce806de3"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/413420/"
+     }
+    ],
     "guide": [],
     "vndb": "v7679"
    },
-   "lastmod": 1795528039
+   "lastmod": 1797147180
   },
   {
    "id": "v7014",
@@ -321,22 +248,21 @@
     "guide": [],
     "vndb": "v7014"
    },
-   "lastmod": 1796740080
+   "lastmod": 1797086880
   },
   {
    "id": "v711",
    "sources": [
     "vndb",
-    "b"
+    "b",
+    "c"
    ],
    "title": "逆转裁判",
    "subtitle": "逆転裁判",
    "released": "2019-04-09",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900_2x.jpg?t=1768866317",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
+   "status": "play",
+   "tags": [],
    "vote": null,
    "started": "",
    "finished": "",
@@ -366,8 +292,8 @@
    "links": {
     "notion": [
      {
-      "src": "b",
-      "url": "https://app.notion.com/p/123-41b046c3b1fb81dd8bead89d4f023e1a"
+      "src": "c",
+      "url": "https://app.notion.com/p/3-435046c3b1fb80e5bf3af9191ceed67d"
      }
     ],
     "store": [
@@ -379,7 +305,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1796971620
+   "lastmod": 1797147900
   },
   {
    "id": "v47009",
@@ -461,7 +387,7 @@
     ],
     "vndb": "v47009"
    },
-   "lastmod": 1796025660
+   "lastmod": 1797089640
   },
   {
    "id": "v70322",
@@ -580,7 +506,7 @@
     ],
     "vndb": "v47769"
    },
-   "lastmod": 1796971020
+   "lastmod": 1797089820
   },
   {
    "id": "v47010",
@@ -646,7 +572,7 @@
     ],
     "vndb": "v47010"
    },
-   "lastmod": 1796971020
+   "lastmod": 1797142980
   },
   {
    "id": "v70731",
@@ -725,7 +651,7 @@
     "guide": [],
     "vndb": "v70731"
    },
-   "lastmod": 1796980200
+   "lastmod": 1797143220
   },
   {
    "id": "v65742",
@@ -809,7 +735,7 @@
     "guide": [],
     "vndb": "v65742"
    },
-   "lastmod": 1796980140
+   "lastmod": 1797143220
   },
   {
    "id": "v10272",
@@ -1170,7 +1096,7 @@
     "guide": [],
     "vndb": "v63847"
    },
-   "lastmod": 1796980200
+   "lastmod": 1797143820
   },
   {
    "id": "v11093",
@@ -1485,7 +1411,7 @@
     "guide": [],
     "vndb": "v8203"
    },
-   "lastmod": 1796979120
+   "lastmod": 1797145320
   },
   {
    "id": "v36067",
@@ -1565,7 +1491,7 @@
     "guide": [],
     "vndb": "v36067"
    },
-   "lastmod": 1796226660
+   "lastmod": 1797145500
   },
   {
    "id": "v17018",
@@ -1660,7 +1586,7 @@
     "guide": [],
     "vndb": "v17018"
    },
-   "lastmod": 1795966140
+   "lastmod": 1797144840
   },
   {
    "id": "v68923",
@@ -1753,7 +1679,7 @@
     "guide": [],
     "vndb": "v69339"
    },
-   "lastmod": 1796980140
+   "lastmod": 1797143700
   },
   {
    "id": "v68425",
@@ -1819,7 +1745,7 @@
     "guide": [],
     "vndb": "v68425"
    },
-   "lastmod": 1796971020
+   "lastmod": 1797144780
   },
   {
    "id": "v50283",
@@ -1906,7 +1832,7 @@
     "guide": [],
     "vndb": "v50283"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797143520
   },
   {
    "id": "v21895",
@@ -1982,7 +1908,7 @@
     ],
     "vndb": "v21895"
    },
-   "lastmod": 1796971020
+   "lastmod": 1797143640
   },
   {
    "id": "v25912",
@@ -2063,7 +1989,7 @@
     ],
     "vndb": "v25912"
    },
-   "lastmod": 1796971020
+   "lastmod": 1797143640
   },
   {
    "id": "v46186",
@@ -2123,7 +2049,7 @@
     "guide": [],
     "vndb": "v46186"
    },
-   "lastmod": 1796980260
+   "lastmod": 1797143760
   },
   {
    "id": "v25542",
@@ -2196,7 +2122,7 @@
     "guide": [],
     "vndb": "v25542"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145140
   },
   {
    "id": "v50551",
@@ -2263,7 +2189,7 @@
     "guide": [],
     "vndb": "v50551"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797146280
   },
   {
    "id": "v26007",
@@ -2340,7 +2266,7 @@
     "guide": [],
     "vndb": "v26007"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145800
   },
   {
    "id": "v39121",
@@ -2415,7 +2341,7 @@
     "guide": [],
     "vndb": "v39121"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797146100
   },
   {
    "id": "v42912",
@@ -2491,7 +2417,7 @@
     "guide": [],
     "vndb": "v42912"
    },
-   "lastmod": 1796971020
+   "lastmod": 1797146340
   },
   {
    "id": "v38886",
@@ -2503,7 +2429,7 @@
    "title": "梦灯花",
    "subtitle": "",
    "released": "2023-11-28",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/library_600x900_schinese_2x.jpg?t=1796790313",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2143680/library_600x900_schinese_2x.jpg?t=1797079712",
    "status": "done",
    "tags": [],
    "vote": 70,
@@ -2602,7 +2528,7 @@
     "guide": [],
     "vndb": "v38886"
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145380
   },
   {
    "id": "v33149",
@@ -2676,7 +2602,7 @@
     "guide": [],
     "vndb": "v33149"
    },
-   "lastmod": 1796978940
+   "lastmod": 1797144960
   },
   {
    "id": "v47771",
@@ -2916,7 +2842,7 @@
     "guide": [],
     "vndb": "v5233"
    },
-   "lastmod": 1796979780
+   "lastmod": 1797143700
   },
   {
    "id": "v58613",
@@ -3389,7 +3315,7 @@
     "guide": [],
     "vndb": "v30925"
    },
-   "lastmod": 1792732920
+   "lastmod": 1797146100
   },
   {
    "id": "v62928",
@@ -5513,7 +5439,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796400660
+   "lastmod": 1797089700
   },
   {
    "id": "a:3c0046c3-b1fb-80c8-8c21-c093b2a144bc",
@@ -5555,7 +5481,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971080
+   "lastmod": 1797143580
   },
   {
    "id": "a:3b4046c3-b1fb-8075-9eee-e20c13628ebe",
@@ -5597,7 +5523,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1797143580
   },
   {
    "id": "a:3a7046c3-b1fb-804a-941e-e81a9797850e",
@@ -5639,7 +5565,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797143520
   },
   {
    "id": "a:3a6046c3-b1fb-8045-8252-cfdd4e0324a6",
@@ -5724,7 +5650,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797143640
   },
   {
    "id": "a:3a5046c3-b1fb-80b4-a3be-c35e7a963311",
@@ -5766,7 +5692,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971080
+   "lastmod": 1797089820
   },
   {
    "id": "a:3a5046c3-b1fb-8039-bf05-fdf563e20eb2",
@@ -5808,7 +5734,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797143640
   },
   {
    "id": "v24312",
@@ -6156,13 +6082,13 @@
    "lastmod": 1792737240
   },
   {
-   "id": "b:434046c3-b1fb-8190-ab88-f0dc5542d3dd",
+   "id": "v71606",
    "sources": [
     "b"
    ],
-   "title": "Ace Attorney: Next Chapter",
+   "title": "逆転裁判：新章",
    "subtitle": "",
-   "released": "",
+   "released": "TBA",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/118ab619d2f12eab439daf228c9f29471203be11/library_capsule_2x.jpg?t=1796977624",
    "status": "wish",
    "tags": [],
@@ -6190,87 +6116,9 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v71606"
    },
-   "lastmod": 1797070860
-  },
-  {
-   "id": "b:434046c3-b1fb-813b-aef1-df56ce806de3",
-   "sources": [
-    "b"
-   ],
-   "title": "Danganronpa 2: Goodbye Despair",
-   "subtitle": "",
-   "released": "2016-04-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413420/library_600x900_tchinese_2x.jpg?t=1781085654",
-   "status": "wish",
-   "tags": [],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [],
-   "makers": [],
-   "price": 68,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/Danganronpa-2-Goodbye-Despair-434046c3b1fb813baef1df56ce806de3"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/413420/"
-     }
-    ],
-    "guide": [],
-    "vndb": ""
-   },
-   "lastmod": 1797070860
-  },
-  {
-   "id": "b:434046c3-b1fb-8186-b7c5-d5054193975b",
-   "sources": [
-    "b"
-   ],
-   "title": "新枪弹辩驳V3 大家自相残杀的新学期",
-   "subtitle": "",
-   "released": "2017-09-25",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/567640/library_600x900_tchinese_2x.jpg?t=1750134757",
-   "status": "wish",
-   "tags": [],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [],
-   "makers": [],
-   "price": 200,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/V3-434046c3b1fb8186b7c5d5054193975b"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/567640/"
-     }
-    ],
-    "guide": [],
-    "vndb": ""
-   },
-   "lastmod": 1797070860
+   "lastmod": 1797087000
   },
   {
    "id": "b:434046c3-b1fb-81a8-a347-ef97dda516c1",
@@ -6553,7 +6401,7 @@
    "title": "Stuck On Me",
    "subtitle": "",
    "released": "2026-12-10",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1796959331",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1797114468",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6585,21 +6433,38 @@
    "lastmod": 1796962860
   },
   {
-   "id": "b:429046c3-b1fb-819f-b55f-d83770566894",
+   "id": "v1719",
    "sources": [
-    "b"
+    "b",
+    "c"
    ],
-   "title": "逆转检察官1&2 御剑精选集",
-   "subtitle": "",
+   "title": "逆转检察官",
+   "subtitle": "逆転検事",
    "released": "2024-09-05",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2401970/library_600x900_schinese_2x.jpg?t=1768864791",
-   "status": "wish",
+   "status": "play",
    "tags": [],
    "vote": null,
    "started": "",
    "finished": "",
    "hours": null,
-   "vtags": [],
+   "vtags": [
+    {
+     "name": "No Romance Plot",
+     "zh": "无恋爱剧情",
+     "color": "#43fa00"
+    },
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
    "makers": [],
    "price": 198,
    "low": null,
@@ -6608,8 +6473,8 @@
    "links": {
     "notion": [
      {
-      "src": "b",
-      "url": "https://app.notion.com/p/1-2-429046c3b1fb819fb55fd83770566894"
+      "src": "c",
+      "url": "https://app.notion.com/p/2-435046c3b1fb80f486abeb36e95ca400"
      }
     ],
     "store": [
@@ -6619,26 +6484,43 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v1719"
    },
-   "lastmod": 1796970600
+   "lastmod": 1797148320
   },
   {
-   "id": "b:429046c3-b1fb-814b-b861-f1faaa2d0e1b",
+   "id": "v717",
    "sources": [
-    "b"
+    "b",
+    "c"
    ],
-   "title": "逆轉裁判456　王泥喜精選集",
-   "subtitle": "",
+   "title": "逆转裁判4",
+   "subtitle": "逆転裁判4",
    "released": "2024-01-24",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/library_600x900_schinese_2x.jpg?t=1791439477",
-   "status": "wish",
+   "status": "play",
    "tags": [],
    "vote": null,
    "started": "",
    "finished": "",
    "hours": null,
-   "vtags": [],
+   "vtags": [
+    {
+     "name": "No Romance Plot",
+     "zh": "无恋爱剧情",
+     "color": "#43fa00"
+    },
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
    "makers": [],
    "price": 248,
    "low": null,
@@ -6647,8 +6529,8 @@
    "links": {
     "notion": [
      {
-      "src": "b",
-      "url": "https://app.notion.com/p/456-429046c3b1fb814bb861f1faaa2d0e1b"
+      "src": "c",
+      "url": "https://app.notion.com/p/6-435046c3b1fb80ce843df82b1eb70ab4"
      }
     ],
     "store": [
@@ -6658,9 +6540,9 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v717"
    },
-   "lastmod": 1796970540
+   "lastmod": 1797148200
   },
   {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
@@ -6699,7 +6581,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795393920
+   "lastmod": 1797086700
   },
   {
    "id": "b:421046c3-b1fb-81e2-9072-d0ae5cd2e9dc",
@@ -6738,7 +6620,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795393920
+   "lastmod": 1797086700
   },
   {
    "id": "b:41e046c3-b1fb-8131-aec1-c1f911ed0c77",
@@ -6777,7 +6659,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795138200
+   "lastmod": 1797086700
   },
   {
    "id": "b:41e046c3-b1fb-814d-964a-e8141d7840f8",
@@ -6816,7 +6698,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795859040
+   "lastmod": 1797086700
   },
   {
    "id": "b:41e046c3-b1fb-8191-88bb-cd38f0314812",
@@ -6855,7 +6737,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795859220
+   "lastmod": 1797086700
   },
   {
    "id": "b:40f046c3-b1fb-8169-a18b-f4acad8c118f",
@@ -7107,7 +6989,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797144780
   },
   {
    "id": "v68347",
@@ -7788,7 +7670,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1797145140
   },
   {
    "id": "v62933",
@@ -9591,7 +9473,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1797144780
   },
   {
    "id": "b:38e046c3-b1fb-80df-9c88-ea84542e6443",
@@ -9709,7 +9591,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979240
+   "lastmod": 1797145500
   },
   {
    "id": "b:375046c3-b1fb-8073-998a-feef06c1127f",
@@ -9749,7 +9631,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1797145500
   },
   {
    "id": "b:375046c3-b1fb-80b3-bec8-e361024af250",
@@ -9789,7 +9671,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145500
   },
   {
    "id": "b:374046c3-b1fb-804b-8a5b-d810f4c221f6",
@@ -9829,7 +9711,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145260
   },
   {
    "id": "v63081",
@@ -10148,7 +10030,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979180
+   "lastmod": 1797145320
   },
   {
    "id": "b:374046c3-b1fb-8075-9e0c-f97a8ea526a1",
@@ -10350,7 +10232,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145560
   },
   {
    "id": "b:34d046c3-b1fb-80fa-9416-fb1b4d8d868c",
@@ -10585,7 +10467,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971080
+   "lastmod": 1797145560
   },
   {
    "id": "v61597",
@@ -10664,7 +10546,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145140
   },
   {
    "id": "b:34d046c3-b1fb-80ad-95a5-d3f34883f4da",
@@ -10994,7 +10876,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796560380
+   "lastmod": 1797145740
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
@@ -11034,7 +10916,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993700
+   "lastmod": 1797145800
   },
   {
    "id": "b:30d046c3-b1fb-8095-9d7c-c8b4ce08fbaf",
@@ -11162,7 +11044,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796739120
+   "lastmod": 1797140280
   },
   {
    "id": "v63019",
@@ -11487,7 +11369,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979000
+   "lastmod": 1797145860
   },
   {
    "id": "b:2f5046c3-b1fb-8089-b0c8-ff6d3d4962e8",
@@ -11527,7 +11409,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971080
+   "lastmod": 1797145860
   },
   {
    "id": "b:2f3046c3-b1fb-80c5-a718-e709b375c0c2",
@@ -11567,7 +11449,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793977440
+   "lastmod": 1797145860
   },
   {
    "id": "v46891",
@@ -11646,7 +11528,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993400
+   "lastmod": 1797145920
   },
   {
    "id": "b:2ef046c3-b1fb-80fb-bf9d-fb7309e01296",
@@ -12177,7 +12059,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993700
+   "lastmod": 1797145800
   },
   {
    "id": "b:2c7046c3-b1fb-803a-9ade-e628ee134e70",
@@ -12295,7 +12177,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992860
+   "lastmod": 1797146220
   },
   {
    "id": "b:2c1046c3-b1fb-80f5-a340-e74734136784",
@@ -12335,7 +12217,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993700
+   "lastmod": 1797145740
   },
   {
    "id": "b:2c1046c3-b1fb-8041-b1e9-c92077055429",
@@ -12492,7 +12374,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992620
+   "lastmod": 1797146340
   },
   {
    "id": "b:2b5046c3-b1fb-80b1-af7e-dc966a310427",
@@ -12532,7 +12414,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992680
+   "lastmod": 1797146580
   },
   {
    "id": "b:2b5046c3-b1fb-8031-a343-d6ec48b66d22",
@@ -12572,7 +12454,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992980
+   "lastmod": 1797146580
   },
   {
    "id": "b:2b5046c3-b1fb-802b-b8df-e0f6421c1415",
@@ -12612,7 +12494,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993400
+   "lastmod": 1797146400
   },
   {
    "id": "b:2b5046c3-b1fb-8017-a332-dacef3f48560",
@@ -12652,7 +12534,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992560
+   "lastmod": 1797146340
   },
   {
    "id": "b:2b5046c3-b1fb-8014-bd48-fc811750551f",
@@ -12692,7 +12574,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992560
+   "lastmod": 1797146340
   },
   {
    "id": "b:2b5046c3-b1fb-80f5-8cbf-d53cbc28557b",
@@ -12732,7 +12614,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992980
+   "lastmod": 1797145440
   },
   {
    "id": "b:2b5046c3-b1fb-8048-bba4-fb9e715fcd68",
@@ -12772,7 +12654,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992560
+   "lastmod": 1797145020
   },
   {
    "id": "b:2b5046c3-b1fb-801e-801d-f707c88124d7",
@@ -12812,7 +12694,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993580
+   "lastmod": 1797145020
   },
   {
    "id": "b:2b5046c3-b1fb-80a2-93f8-e5c3812c5b6a",
@@ -12852,7 +12734,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796977560
+   "lastmod": 1797146640
   },
   {
    "id": "b:2b5046c3-b1fb-802b-a35e-da936a578b18",
@@ -12892,7 +12774,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992860
+   "lastmod": 1797146580
   },
   {
    "id": "b:2b5046c3-b1fb-804a-8bdf-eb60a38c846c",
@@ -12932,7 +12814,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797146580
   },
   {
    "id": "b:2b5046c3-b1fb-80de-be94-f4b7f94133ef",
@@ -12972,7 +12854,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992980
+   "lastmod": 1797146280
   },
   {
    "id": "b:2b5046c3-b1fb-8061-a5dd-ef7e7ce9f3c0",
@@ -13012,7 +12894,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796978940
+   "lastmod": 1797145440
   },
   {
    "id": "b:2b5046c3-b1fb-801f-b1e7-deb07dedd09f",
@@ -13052,7 +12934,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993580
+   "lastmod": 1797145080
   },
   {
    "id": "b:2b5046c3-b1fb-8067-a7f9-eb8ae792fe15",
@@ -13060,7 +12942,7 @@
     "b",
     "c"
    ],
-   "title": "Wallpaper Engine",
+   "title": "壁纸引擎",
    "subtitle": "",
    "released": "2018-11-17",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/library_600x900_schinese_2x.jpg?t=1796771493",
@@ -13080,7 +12962,7 @@
     "notion": [
      {
       "src": "c",
-      "url": "https://app.notion.com/p/Wallpaper-Engine-3f5046c3b1fb80a596d6d8ce8820cce6"
+      "url": "https://app.notion.com/p/3f5046c3b1fb80a596d6d8ce8820cce6"
      }
     ],
     "store": [
@@ -13092,7 +12974,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993520
+   "lastmod": 1797144960
   },
   {
    "id": "b:2b5046c3-b1fb-8006-b23a-ca62884bbc72",
@@ -13265,7 +13147,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145560
   },
   {
    "id": "b:2b5046c3-b1fb-80e9-956e-ed17ad67e885",
@@ -13600,7 +13482,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979300
+   "lastmod": 1797146640
   },
   {
    "id": "b:2b5046c3-b1fb-8029-b003-e4dd133712a1",
@@ -13938,7 +13820,7 @@
    "title": "林中女巫",
    "subtitle": "",
    "released": "2025-11-20",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425680/03e6a76a3887f38671b29cbdb856cfb40a0b6f13/library_capsule_schinese_2x.jpg?t=1796890089",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2425680/03e6a76a3887f38671b29cbdb856cfb40a0b6f13/library_capsule_schinese_2x.jpg?t=1797141106",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -14135,7 +14017,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796971020
+   "lastmod": 1797145740
   },
   {
    "id": "b:2b5046c3-b1fb-8005-ab16-f53b0abe87cf",
@@ -14214,7 +14096,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992800
+   "lastmod": 1797146100
   },
   {
    "id": "b:2a5046c3-b1fb-8049-9850-c9cf42aed144",
@@ -14293,7 +14175,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993640
+   "lastmod": 1797146400
   },
   {
    "id": "b:2a1046c3-b1fb-80cc-9bb7-ec0ff2b5273e",
@@ -14567,7 +14449,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993460
+   "lastmod": 1797146400
   },
   {
    "id": "b:2a1046c3-b1fb-805a-a0e8-c1b5f7b23021",
@@ -14607,7 +14489,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145980
   },
   {
    "id": "b:2a1046c3-b1fb-8019-b74d-ed596ba4e520",
@@ -14764,7 +14646,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796978760
+   "lastmod": 1797146580
   },
   {
    "id": "b:2a1046c3-b1fb-805c-a3d2-c25a652e688a",
@@ -15094,7 +14976,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992920
+   "lastmod": 1797146640
   },
   {
    "id": "v27058",
@@ -15440,7 +15322,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796978700
+   "lastmod": 1797145260
   },
   {
    "id": "v5916",
@@ -15613,7 +15495,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796993160
+   "lastmod": 1797145800
   },
   {
    "id": "b:2a1046c3-b1fb-8031-b9fb-d32e3097cd18",
@@ -15653,7 +15535,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796992800
+   "lastmod": 1797146640
   },
   {
    "id": "v54856",
@@ -15995,7 +15877,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796978880
+   "lastmod": 1797146640
   },
   {
    "id": "b:2a1046c3-b1fb-8084-828d-e895e53b5589",
@@ -16074,7 +15956,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979300
+   "lastmod": 1797146580
   },
   {
    "id": "b:2a1046c3-b1fb-800c-9219-f91bd546bdad",
@@ -16231,7 +16113,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796979000
+   "lastmod": 1797146460
   },
   {
    "id": "v58305",
@@ -16922,7 +16804,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796970900
+   "lastmod": 1797145980
   }
  ]
 }
