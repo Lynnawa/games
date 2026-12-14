@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:23:13.271Z",
+ "updated": "2026-12-14T08:53:58.379Z",
  "items": [
   {
    "id": "v19987",
@@ -84,7 +84,7 @@
     "guide": [],
     "vndb": "v19987"
    },
-   "lastmod": 1797091200
+   "lastmod": 1797153060
   },
   {
    "id": "v18334",
@@ -305,7 +305,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1797147900
+   "lastmod": 1797154200
   },
   {
    "id": "v47009",
@@ -387,7 +387,7 @@
     ],
     "vndb": "v47009"
    },
-   "lastmod": 1797089640
+   "lastmod": 1797152880
   },
   {
    "id": "v70322",
@@ -506,7 +506,7 @@
     ],
     "vndb": "v47769"
    },
-   "lastmod": 1797089820
+   "lastmod": 1797152880
   },
   {
    "id": "v47010",
@@ -572,7 +572,7 @@
     ],
     "vndb": "v47010"
    },
-   "lastmod": 1797142980
+   "lastmod": 1797152760
   },
   {
    "id": "v70731",
@@ -651,7 +651,7 @@
     "guide": [],
     "vndb": "v70731"
    },
-   "lastmod": 1797143220
+   "lastmod": 1797152160
   },
   {
    "id": "v65742",
@@ -735,7 +735,7 @@
     "guide": [],
     "vndb": "v65742"
    },
-   "lastmod": 1797143220
+   "lastmod": 1797152220
   },
   {
    "id": "v10272",
@@ -1411,7 +1411,7 @@
     "guide": [],
     "vndb": "v8203"
    },
-   "lastmod": 1797145320
+   "lastmod": 1797153180
   },
   {
    "id": "v36067",
@@ -1679,7 +1679,7 @@
     "guide": [],
     "vndb": "v69339"
    },
-   "lastmod": 1797143700
+   "lastmod": 1797153180
   },
   {
    "id": "v68425",
@@ -1908,7 +1908,7 @@
     ],
     "vndb": "v21895"
    },
-   "lastmod": 1797143640
+   "lastmod": 1797152820
   },
   {
    "id": "v25912",
@@ -1989,7 +1989,7 @@
     ],
     "vndb": "v25912"
    },
-   "lastmod": 1797143640
+   "lastmod": 1797152880
   },
   {
    "id": "v46186",
@@ -2049,7 +2049,7 @@
     "guide": [],
     "vndb": "v46186"
    },
-   "lastmod": 1797143760
+   "lastmod": 1797153180
   },
   {
    "id": "v25542",
@@ -2122,7 +2122,7 @@
     "guide": [],
     "vndb": "v25542"
    },
-   "lastmod": 1797145140
+   "lastmod": 1797153180
   },
   {
    "id": "v50551",
@@ -2189,7 +2189,7 @@
     "guide": [],
     "vndb": "v50551"
    },
-   "lastmod": 1797146280
+   "lastmod": 1797153240
   },
   {
    "id": "v26007",
@@ -2266,7 +2266,7 @@
     "guide": [],
     "vndb": "v26007"
    },
-   "lastmod": 1797145800
+   "lastmod": 1797153180
   },
   {
    "id": "v39121",
@@ -2341,7 +2341,7 @@
     "guide": [],
     "vndb": "v39121"
    },
-   "lastmod": 1797146100
+   "lastmod": 1797153240
   },
   {
    "id": "v42912",
@@ -5439,7 +5439,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797089700
+   "lastmod": 1797152160
   },
   {
    "id": "a:3c0046c3-b1fb-80c8-8c21-c093b2a144bc",
@@ -5481,7 +5481,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797143580
+   "lastmod": 1797152100
   },
   {
    "id": "a:3b4046c3-b1fb-8075-9eee-e20c13628ebe",
@@ -5523,7 +5523,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797143580
+   "lastmod": 1797152100
   },
   {
    "id": "a:3a7046c3-b1fb-804a-941e-e81a9797850e",
@@ -5565,7 +5565,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797143520
+   "lastmod": 1797152100
   },
   {
    "id": "a:3a6046c3-b1fb-8045-8252-cfdd4e0324a6",
@@ -5650,7 +5650,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797143640
+   "lastmod": 1797152100
   },
   {
    "id": "a:3a5046c3-b1fb-80b4-a3be-c35e7a963311",
@@ -5692,7 +5692,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797089820
+   "lastmod": 1797152040
   },
   {
    "id": "a:3a5046c3-b1fb-8039-bf05-fdf563e20eb2",
@@ -5734,7 +5734,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797143640
+   "lastmod": 1797152100
   },
   {
    "id": "v24312",
@@ -5920,8 +5920,8 @@
    "sources": [
     "a"
    ],
-   "title": "sins of KALEIDO 塔巡りし因果の魔女",
-   "subtitle": "",
+   "title": "sins of KALEIDO 巡塔的因果魔女",
+   "subtitle": "sins of KALEIDO 塔巡りし因果の魔女",
    "released": "2026-07-16",
    "cover": "https://t.vndb.org/cv.t/96/123496.jpg",
    "status": "wish",
@@ -6080,6 +6080,45 @@
     "vndb": "v26154"
    },
    "lastmod": 1792737240
+  },
+  {
+   "id": "b:436046c3-b1fb-81de-928e-c96b8269753e",
+   "sources": [
+    "b"
+   ],
+   "title": "推理冒险 犯人是女仆",
+   "subtitle": "",
+   "released": "2026-12-01",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4087550/ce9e89535a6f582ea7eb8435a187065f159e9155/library_capsule_schinese_2x.jpg?t=1796172943",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 48,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/436046c3b1fb81de928ec96b8269753e"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4087550/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797238080
   },
   {
    "id": "v71606",
@@ -6486,7 +6525,7 @@
     "guide": [],
     "vndb": "v1719"
    },
-   "lastmod": 1797148320
+   "lastmod": 1797154200
   },
   {
    "id": "v717",
@@ -6542,7 +6581,7 @@
     "guide": [],
     "vndb": "v717"
    },
-   "lastmod": 1797148200
+   "lastmod": 1797154200
   },
   {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
@@ -6989,7 +7028,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797144780
+   "lastmod": 1797153240
   },
   {
    "id": "v68347",
@@ -7083,7 +7122,7 @@
    "title": "破禁",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1792117988",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1797235725",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7346,7 +7385,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1791698580
+   "lastmod": 1797155280
   },
   {
    "id": "b:3f2046c3-b1fb-808b-9834-d5970fb208a1",
@@ -9473,7 +9512,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797144780
+   "lastmod": 1797152340
   },
   {
    "id": "b:38e046c3-b1fb-80df-9c88-ea84542e6443",
@@ -9591,7 +9630,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145500
+   "lastmod": 1797152280
   },
   {
    "id": "b:375046c3-b1fb-8073-998a-feef06c1127f",
@@ -10546,7 +10585,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145140
+   "lastmod": 1797152340
   },
   {
    "id": "b:34d046c3-b1fb-80ad-95a5-d3f34883f4da",
@@ -11449,7 +11488,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145860
+   "lastmod": 1797152940
   },
   {
    "id": "v46891",
@@ -12494,7 +12533,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797146400
+   "lastmod": 1797152400
   },
   {
    "id": "b:2b5046c3-b1fb-8017-a332-dacef3f48560",
@@ -12574,7 +12613,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797146340
+   "lastmod": 1797153120
   },
   {
    "id": "b:2b5046c3-b1fb-80f5-8cbf-d53cbc28557b",
@@ -12694,7 +12733,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145020
+   "lastmod": 1797152280
   },
   {
    "id": "b:2b5046c3-b1fb-80a2-93f8-e5c3812c5b6a",
@@ -12785,7 +12824,7 @@
    "title": "蒜什么建造师",
    "subtitle": "",
    "released": "2024-01-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512920/library_600x900_schinese_2x.jpg?t=1796628772",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512920/library_600x900_schinese_2x.jpg?t=1797219677",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -12934,7 +12973,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145080
+   "lastmod": 1797152220
   },
   {
    "id": "b:2b5046c3-b1fb-8067-a7f9-eb8ae792fe15",
@@ -13147,7 +13186,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145560
+   "lastmod": 1797152940
   },
   {
    "id": "b:2b5046c3-b1fb-80e9-956e-ed17ad67e885",
@@ -13716,7 +13755,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1780499820
+   "lastmod": 1797155580
   },
   {
    "id": "b:2b5046c3-b1fb-80a8-b14f-e9b76f5e7b8d",
@@ -14096,7 +14135,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797146100
+   "lastmod": 1797152340
   },
   {
    "id": "b:2a5046c3-b1fb-8049-9850-c9cf42aed144",
@@ -14175,7 +14214,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797146400
+   "lastmod": 1797153120
   },
   {
    "id": "b:2a1046c3-b1fb-80cc-9bb7-ec0ff2b5273e",
@@ -14976,7 +15015,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797146640
+   "lastmod": 1797153240
   },
   {
    "id": "v27058",
@@ -16804,7 +16843,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797145980
+   "lastmod": 1797152940
   }
  ]
 }
