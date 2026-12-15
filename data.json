@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:53:58.379Z",
+ "updated": "2026-12-15T14:55:04.755Z",
  "items": [
   {
    "id": "v19987",
@@ -1586,7 +1586,7 @@
     "guide": [],
     "vndb": "v17018"
    },
-   "lastmod": 1797144840
+   "lastmod": 1797240360
   },
   {
    "id": "v68923",
@@ -2049,7 +2049,7 @@
     "guide": [],
     "vndb": "v46186"
    },
-   "lastmod": 1797153180
+   "lastmod": 1797240360
   },
   {
    "id": "v25542",
@@ -2714,7 +2714,7 @@
     "guide": [],
     "vndb": "v59728"
    },
-   "lastmod": 1796739120
+   "lastmod": 1797321660
   },
   {
    "id": "v34743",
@@ -3464,7 +3464,7 @@
    "title": "中二病咨询室：第二现实译者",
    "subtitle": "さとり中二病相談室 -第二現実の翻訳者-",
    "released": "2026-10-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1796956249",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1797260424",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -5414,7 +5414,7 @@
    "vote": null,
    "started": "2026-11-18",
    "finished": "",
-   "hours": null,
+   "hours": 97.5,
    "vtags": [],
    "makers": [
     "NS"
@@ -5439,7 +5439,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797152160
+   "lastmod": 1797239040
   },
   {
    "id": "a:3c0046c3-b1fb-80c8-8c21-c093b2a144bc",
@@ -6082,12 +6082,12 @@
    "lastmod": 1792737240
   },
   {
-   "id": "b:436046c3-b1fb-81de-928e-c96b8269753e",
+   "id": "v60339",
    "sources": [
     "b"
    ],
    "title": "推理冒险 犯人是女仆",
-   "subtitle": "",
+   "subtitle": "ミステリーアドベンチャー 犯人はメイド",
    "released": "2026-12-01",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4087550/ce9e89535a6f582ea7eb8435a187065f159e9155/library_capsule_schinese_2x.jpg?t=1796172943",
    "status": "wish",
@@ -6096,7 +6096,13 @@
    "started": "",
    "finished": "",
    "hours": null,
-   "vtags": [],
+   "vtags": [
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
    "makers": [],
    "price": 48,
    "low": null,
@@ -6116,9 +6122,9 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v60339"
    },
-   "lastmod": 1797238080
+   "lastmod": 1797343860
   },
   {
    "id": "v71606",
@@ -6238,13 +6244,13 @@
    "lastmod": 1797070860
   },
   {
-   "id": "b:434046c3-b1fb-81b7-9951-c787c9a01293",
+   "id": "v69894",
    "sources": [
     "b"
    ],
    "title": "囚者琥珀",
    "subtitle": "",
-   "released": "",
+   "released": "2027",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352630/697db7e0e4e998c6840b40f415a1f3a5009937f4/library_capsule_schinese_2x.jpg?t=1796877694",
    "status": "wish",
    "tags": [],
@@ -6272,18 +6278,18 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v69894"
    },
-   "lastmod": 1797070860
+   "lastmod": 1797343920
   },
   {
-   "id": "b:434046c3-b1fb-81a3-962e-d23dc801f987",
+   "id": "v38890",
    "sources": [
     "b"
    ],
    "title": "Red Rebellion",
    "subtitle": "",
-   "released": "",
+   "released": "2027",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114160/d7454c4999f9cbef8ba6d070d46ae5fc354b83fb/library_600x900_2x.jpg?t=1787599914",
    "status": "wish",
    "tags": [],
@@ -6291,7 +6297,13 @@
    "started": "",
    "finished": "",
    "hours": null,
-   "vtags": [],
+   "vtags": [
+    {
+     "name": "Girl x Girl Romance",
+     "zh": "GLg",
+     "color": "#fa0000"
+    }
+   ],
    "makers": [],
    "price": null,
    "low": null,
@@ -6311,9 +6323,9 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v38890"
    },
-   "lastmod": 1797070860
+   "lastmod": 1797343920
   },
   {
    "id": "b:434046c3-b1fb-818e-beb1-cf7dad24009a",
@@ -6394,12 +6406,12 @@
    "lastmod": 1797070860
   },
   {
-   "id": "b:434046c3-b1fb-810a-a635-d1be817dc6c0",
+   "id": "v51361",
    "sources": [
     "b"
    ],
-   "title": "The Thief, the Witch, the Toad, and the Mushroom.",
-   "subtitle": "",
+   "title": "小偷，女巫，蟾蜍与蘑菇",
+   "subtitle": "The Thief, the Witch, the Toad, and the Mushroom.",
    "released": "2024-03-22",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233770/library_600x900_2x.jpg?t=1795837508",
    "status": "wish",
@@ -6408,7 +6420,13 @@
    "started": "",
    "finished": "",
    "hours": null,
-   "vtags": [],
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    }
+   ],
    "makers": [],
    "price": null,
    "low": null,
@@ -6428,9 +6446,9 @@
      }
     ],
     "guide": [],
-    "vndb": ""
+    "vndb": "v51361"
    },
-   "lastmod": 1797070860
+   "lastmod": 1797343920
   },
   {
    "id": "b:432046c3-b1fb-8118-aacb-f0b18fb0a16f",
@@ -6914,7 +6932,7 @@
    "title": "格里米斯工匠　The Artisan of Glimmith",
    "subtitle": "",
    "released": "2026-03-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/9d0ccdc81da054861a5bb0485adb17066b4248e4/library_capsule_2x.jpg?t=1796940839",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4160210/9d0ccdc81da054861a5bb0485adb17066b4248e4/library_capsule_2x.jpg?t=1797281159",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7122,7 +7140,7 @@
    "title": "破禁",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1797235725",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1797344478",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7268,7 +7286,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796739120
+   "lastmod": 1797321660
   },
   {
    "id": "b:3f6046c3-b1fb-813b-bf9c-ff6a30993765",
@@ -7680,7 +7698,7 @@
    "title": "PEAK",
    "subtitle": "",
    "released": "2026-06-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900_2x.jpg?t=1792684718",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900_2x.jpg?t=1797261619",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -9760,7 +9778,7 @@
    "title": "灵界奇谈：卧龙",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234660/820c5e1207a637a67c95166862d25656f5ec8737/library_capsule_schinese_2x.jpg?t=1795952913",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234660/820c5e1207a637a67c95166862d25656f5ec8737/library_capsule_schinese_2x.jpg?t=1797258252",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -12023,7 +12041,7 @@
    "title": "橘香仲夏",
    "subtitle": "",
    "released": "2027-01-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1796893728",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1797305225",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -12824,7 +12842,7 @@
    "title": "蒜什么建造师",
    "subtitle": "",
    "released": "2024-01-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512920/library_600x900_schinese_2x.jpg?t=1797219677",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2512920/library_600x900_schinese_2x.jpg?t=1797239620",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -13274,7 +13292,7 @@
    "title": "不可以和偶像XXX吗？",
    "subtitle": "アイドルと〇〇しちゃダメですか？",
    "released": "2026-03-03",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4067070/5e17d81bf4d01f8072187a3afe3328068bee272a/library_capsule_2x.jpg?t=1782196417",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4067070/5e17d81bf4d01f8072187a3afe3328068bee272a/library_capsule_2x.jpg?t=1797337061",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -13765,7 +13783,7 @@
    "title": "薇拉里娅的烛花 Veloria: The Knot of Candles",
    "subtitle": "",
    "released": "2025-04-30",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859860/4a3abb76e3762fe35fea026eac245d58ba133cf9/library_600x900_2x.jpg?t=1793948067",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2859860/4a3abb76e3762fe35fea026eac245d58ba133cf9/library_600x900_2x.jpg?t=1797294835",
    "status": "wish",
    "tags": [],
    "vote": null,
