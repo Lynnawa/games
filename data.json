@@ -1,6 +1,200 @@
 {
- "updated": "2026-12-15T14:55:04.755Z",
+ "updated": "2026-12-16T09:06:45.096Z",
  "items": [
+  {
+   "id": "v26532",
+   "sources": [
+    "vndb",
+    "b"
+   ],
+   "title": "AI：梦境档案",
+   "subtitle": "AI：ソムニウム ファイル",
+   "released": "2019-09-18",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/948740/library_600x900_2x.jpg?t=1750221445",
+   "status": "wish",
+   "tags": [
+    "VNDB愿望单"
+   ],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "No Romance Plot",
+     "zh": "无恋爱剧情",
+     "color": "#43fa00"
+    },
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": 90,
+   "low": 17.9,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/AI-The-Somnium-Files-374046c3b1fb8070870cf591268d442f"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/948740"
+     }
+    ],
+    "guide": [],
+    "vndb": "v26532"
+   },
+   "lastmod": 1797372610
+  },
+  {
+   "id": "v55357",
+   "sources": [
+    "vndb"
+   ],
+   "title": "无法成眠的伊达键 - From AI：梦境档案",
+   "subtitle": "伊達鍵は眠らない – From AI：ソムニウムファイル",
+   "released": "2025-07-25",
+   "cover": "https://t.vndb.org/cv.t/59/107059.jpg",
+   "status": "wish",
+   "tags": [
+    "VNDB愿望单"
+   ],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [],
+    "store": [],
+    "guide": [],
+    "vndb": "v55357"
+   },
+   "lastmod": 1797372602
+  },
+  {
+   "id": "v31469",
+   "sources": [
+    "vndb"
+   ],
+   "title": "AI：梦境档案 涅槃肇始",
+   "subtitle": "AI: ソムニウムファイル ニルヴァーナイニシアチブ",
+   "released": "2022-06-23",
+   "cover": "https://t.vndb.org/cv.t/62/75862.jpg",
+   "status": "wish",
+   "tags": [
+    "VNDB愿望单"
+   ],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [],
+    "store": [],
+    "guide": [],
+    "vndb": "v31469"
+   },
+   "lastmod": 1797372587
+  },
+  {
+   "id": "v711",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "逆转裁判",
+   "subtitle": "逆転裁判",
+   "released": "2019-04-09",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900_2x.jpg?t=1768866317",
+   "status": "play",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "No Romance Plot",
+     "zh": "无恋爱剧情",
+     "color": "#43fa00"
+    },
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": 148,
+   "low": 233.31,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/3-435046c3b1fb80e5bf3af9191ceed67d"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/787480/"
+     }
+    ],
+    "guide": [],
+    "vndb": "v711"
+   },
+   "lastmod": 1797411060
+  },
   {
    "id": "v19987",
    "sources": [
@@ -249,63 +443,6 @@
     "vndb": "v7014"
    },
    "lastmod": 1797086880
-  },
-  {
-   "id": "v711",
-   "sources": [
-    "vndb",
-    "b",
-    "c"
-   ],
-   "title": "逆转裁判",
-   "subtitle": "逆転裁判",
-   "released": "2019-04-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900_2x.jpg?t=1768866317",
-   "status": "play",
-   "tags": [],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Romance Plot",
-     "zh": "无恋爱剧情",
-     "color": "#43fa00"
-    },
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 148,
-   "low": 233.31,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/3-435046c3b1fb80e5bf3af9191ceed67d"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/787480/"
-     }
-    ],
-    "guide": [],
-    "vndb": "v711"
-   },
-   "lastmod": 1797154200
   },
   {
    "id": "v47009",
@@ -572,7 +709,7 @@
     ],
     "vndb": "v47010"
    },
-   "lastmod": 1797152760
+   "lastmod": 1797355920
   },
   {
    "id": "v70731",
@@ -1230,106 +1367,6 @@
     "vndb": "v16212"
    },
    "lastmod": 1792737420
-  },
-  {
-   "id": "v31469",
-   "sources": [
-    "vndb"
-   ],
-   "title": "AI：梦境档案 涅槃肇始",
-   "subtitle": "AI: ソムニウムファイル ニルヴァーナイニシアチブ",
-   "released": "2022-06-23",
-   "cover": "https://t.vndb.org/cv.t/62/75862.jpg",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [],
-    "store": [],
-    "guide": [],
-    "vndb": "v31469"
-   },
-   "lastmod": 1792736397
-  },
-  {
-   "id": "v26532",
-   "sources": [
-    "vndb",
-    "b"
-   ],
-   "title": "AI：梦境档案",
-   "subtitle": "AI：ソムニウム ファイル",
-   "released": "2019-09-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/948740/library_600x900_2x.jpg?t=1750221445",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Romance Plot",
-     "zh": "无恋爱剧情",
-     "color": "#43fa00"
-    },
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 90,
-   "low": 17.9,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/AI-The-Somnium-Files-374046c3b1fb8070870cf591268d442f"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/948740"
-     }
-    ],
-    "guide": [],
-    "vndb": "v26532"
-   },
-   "lastmod": 1792736389
   },
   {
    "id": "v8203",
@@ -2677,7 +2714,7 @@
    "title": "虚妄爱丽丝 －岐梦重缘－",
    "subtitle": "偽りのアリス -Retold Tale-",
    "released": "2026-11-27",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013270/81b5298592019f07835441b339c40478aae1b7b6/library_capsule_schinese_2x.jpg?t=1795742617",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013270/81b5298592019f07835441b339c40478aae1b7b6/library_capsule_schinese_2x.jpg?t=1797388000",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -3213,43 +3250,6 @@
     "vndb": "v69402"
    },
    "lastmod": 1796874180
-  },
-  {
-   "id": "v55357",
-   "sources": [
-    "vndb"
-   ],
-   "title": "无法成眠的伊达键 - From AI：梦境档案",
-   "subtitle": "伊達鍵は眠らない – From AI：ソムニウムファイル",
-   "released": "2025-07-25",
-   "cover": "https://t.vndb.org/cv.t/59/107059.jpg",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [],
-    "store": [],
-    "guide": [],
-    "vndb": "v55357"
-   },
-   "lastmod": 1791352772
   },
   {
    "id": "v30925",
@@ -6082,6 +6082,45 @@
    "lastmod": 1792737240
   },
   {
+   "id": "b:438046c3-b1fb-8115-a0da-dc486dabfa6b",
+   "sources": [
+    "b"
+   ],
+   "title": "熙末拉的陨落",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/a40eb5181509f6acfded015aca6e81ba1ee40eca/library_capsule_2x.jpg?t=1796990199",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/438046c3b1fb8115a0dadc486dabfa6b"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3225710/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797411660
+  },
+  {
    "id": "v60339",
    "sources": [
     "b"
@@ -6124,7 +6163,7 @@
     "guide": [],
     "vndb": "v60339"
    },
-   "lastmod": 1797343860
+   "lastmod": 1797365880
   },
   {
    "id": "v71606",
@@ -6212,7 +6251,7 @@
    "title": "雷顿教授与蒸汽新世界",
    "subtitle": "",
    "released": "2026-12-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1796829310",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1797405285",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6251,7 +6290,7 @@
    "title": "囚者琥珀",
    "subtitle": "",
    "released": "2027",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352630/697db7e0e4e998c6840b40f415a1f3a5009937f4/library_capsule_schinese_2x.jpg?t=1796877694",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352630/697db7e0e4e998c6840b40f415a1f3a5009937f4/library_capsule_schinese_2x.jpg?t=1797406589",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6794,7 +6833,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797086700
+   "lastmod": 1797365940
   },
   {
    "id": "b:40f046c3-b1fb-8169-a18b-f4acad8c118f",
@@ -6872,7 +6911,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795859280
+   "lastmod": 1797365940
   },
   {
    "id": "v3112",
@@ -7687,7 +7726,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1791698580
+   "lastmod": 1797366180
   },
   {
    "id": "b:3e7046c3-b1fb-800c-9b1f-ddef4266584e",
@@ -8216,7 +8255,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784210580
+   "lastmod": 1797366180
   },
   {
    "id": "v11179",
@@ -8435,7 +8474,7 @@
    "title": "Sill Cats",
    "subtitle": "",
    "released": "2026-05-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1792512951",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1797403079",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8464,7 +8503,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784213760
+   "lastmod": 1797366000
   },
   {
    "id": "b:39f046c3-b1fb-808e-abdd-f6a1babb938e",
@@ -8503,7 +8542,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784210580
+   "lastmod": 1797366180
   },
   {
    "id": "b:39f046c3-b1fb-809f-925e-cac53d72f065",
@@ -8581,7 +8620,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784210580
+   "lastmod": 1797366000
   },
   {
    "id": "b:39f046c3-b1fb-8042-96f4-f5e8d471fb04",
@@ -10008,7 +10047,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1789015140
+   "lastmod": 1797366000
   },
   {
    "id": "b:374046c3-b1fb-805b-ad8b-fce83386a1e4",
@@ -10328,7 +10367,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1777089480
+   "lastmod": 1797366240
   },
   {
    "id": "b:34d046c3-b1fb-80a6-9da5-efee39891258",
@@ -10367,7 +10406,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1777089420
+   "lastmod": 1797366120
   },
   {
    "id": "b:34d046c3-b1fb-80f5-a8c9-c5d1fef9b5c5",
@@ -10445,7 +10484,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1793511600
+   "lastmod": 1797365940
   },
   {
    "id": "b:34d046c3-b1fb-8087-8ec7-f604eb4d7fd7",
@@ -11012,7 +11051,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1784224380
+   "lastmod": 1797366240
   },
   {
    "id": "v47740",
@@ -13549,7 +13588,7 @@
    "title": "房产达人",
    "subtitle": "",
    "released": "2018-05-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/e28856fc6bbdf3d8a4d612e8d3cb7a4c400c4220/library_600x900_2x.jpg?t=1796328472",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/e28856fc6bbdf3d8a4d612e8d3cb7a4c400c4220/library_600x900_2x.jpg?t=1797367252",
    "status": "play",
    "tags": [],
    "vote": null,
@@ -13695,7 +13734,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1794830280
+   "lastmod": 1797366120
   },
   {
    "id": "b:2b5046c3-b1fb-80c7-8153-e5502ce846df",
@@ -14791,7 +14830,7 @@
    "title": "黃昏旅店",
    "subtitle": "誰ソ彼ホテル",
    "released": "2024-01-23",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622260/library_600x900_tchinese_2x.jpg?t=1746062740",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622260/library_600x900_tchinese_2x.jpg?t=1797388492",
    "status": "wish",
    "tags": [],
    "vote": null,
