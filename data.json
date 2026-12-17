@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:06:45.096Z",
+ "updated": "2026-12-17T01:17:38.361Z",
  "items": [
   {
    "id": "v26532",
@@ -947,7 +947,7 @@
    ],
    "title": "激论激议激辩学生会",
    "subtitle": "ディスディスディスカッション",
-   "released": "2027",
+   "released": "2027-01-28",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057250/cda7a392a6bc648389304aa670353a2bffd65d0b/library_capsule_schinese_2x.jpg?t=1793608717",
    "status": "wish",
    "tags": [
@@ -6082,6 +6082,45 @@
    "lastmod": 1792737240
   },
   {
+   "id": "b:438046c3-b1fb-8168-bb98-c5e5201275f1",
+   "sources": [
+    "b"
+   ],
+   "title": "Broken Minds",
+   "subtitle": "",
+   "released": "2018-05-28",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746420/library_600x900_2x.jpg?t=1726254510",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 29,
+   "low": 5.8,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Broken-Minds-438046c3b1fb8168bb98c5e5201275f1"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/746420/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797428700
+  },
+  {
    "id": "b:438046c3-b1fb-8115-a0da-dc486dabfa6b",
    "sources": [
     "b"
@@ -6089,7 +6128,7 @@
    "title": "熙末拉的陨落",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/a40eb5181509f6acfded015aca6e81ba1ee40eca/library_capsule_2x.jpg?t=1796990199",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/a40eb5181509f6acfded015aca6e81ba1ee40eca/library_capsule_2x.jpg?t=1797432212",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7000,7 +7039,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796972580
+   "lastmod": 1797427800
   },
   {
    "id": "v69320",
@@ -7179,7 +7218,7 @@
    "title": "破禁",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1797344478",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1797449634",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7452,7 +7491,7 @@
    "title": "针影裁梦",
    "subtitle": "",
    "released": "2026-09-21",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/67bf95692d6ae233c5bce44251f815d69f73cc55/library_capsule_schinese_2x.jpg?t=1796732691",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/67bf95692d6ae233c5bce44251f815d69f73cc55/library_capsule_schinese_2x.jpg?t=1797447800",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7491,7 +7530,7 @@
    "title": "博德之门3",
    "subtitle": "",
    "released": "2023-08-03",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1777363040",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900_2x.jpg?t=1797422384",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8315,7 +8354,7 @@
     "guide": [],
     "vndb": "v11179"
    },
-   "lastmod": 1796972520
+   "lastmod": 1797427860
   },
   {
    "id": "v7803",
@@ -8474,7 +8513,7 @@
    "title": "Sill Cats",
    "subtitle": "",
    "released": "2026-05-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1797403079",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1797441120",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8831,7 +8870,7 @@
    "title": "女神异闻录４ Revival",
    "subtitle": "",
    "released": "2027-02-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8770541e86163e33ffc246c54aa7edd975c81326/library_capsule_2x.jpg?t=1796774856",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2963950/8770541e86163e33ffc246c54aa7edd975c81326/library_capsule_2x.jpg?t=1797468185",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -11121,7 +11160,7 @@
    "vtags": [],
    "makers": [],
    "price": 93,
-   "low": 78,
+   "low": 59.52,
    "paid": null,
    "releases": [],
    "links": {
@@ -11140,7 +11179,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797140280
+   "lastmod": 1797428280
   },
   {
    "id": "v63019",
@@ -11584,7 +11623,7 @@
     "guide": [],
     "vndb": "v46891"
    },
-   "lastmod": 1796973600
+   "lastmod": 1797427920
   },
   {
    "id": "b:2f0046c3-b1fb-805c-a070-d159c719a370",
@@ -14673,7 +14712,7 @@
    "title": "密室逃脱模拟器2",
    "subtitle": "",
    "released": "2025-10-27",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879840/aaa620f21dbb40a02a0374777b0d8afe7a248a80/library_capsule_2x.jpg?t=1790013058",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2879840/aaa620f21dbb40a02a0374777b0d8afe7a248a80/library_capsule_2x.jpg?t=1797455893",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -16703,7 +16742,7 @@
    "title": "巴别塔圣歌",
    "subtitle": "",
    "released": "2023-09-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/library_600x900_schinese_2x.jpg?t=1774006124",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/library_600x900_schinese_2x.jpg?t=1797432275",
    "status": "wish",
    "tags": [],
    "vote": null,
