@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:20:31.039Z",
+ "updated": "2026-12-18T23:20:24.940Z",
  "items": [
   {
    "id": "v26532",
@@ -174,7 +174,7 @@
    ],
    "makers": [],
    "price": 148,
-   "low": 233.31,
+   "low": null,
    "paid": null,
    "releases": [],
    "links": {
@@ -193,7 +193,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1797411060
+   "lastmod": 1797576300
   },
   {
    "id": "v19987",
@@ -389,7 +389,7 @@
     "guide": [],
     "vndb": "v7679"
    },
-   "lastmod": 1797147180
+   "lastmod": 1797576000
   },
   {
    "id": "v7014",
@@ -423,7 +423,7 @@
    ],
    "makers": [],
    "price": 68,
-   "low": 68.7,
+   "low": 36.72,
    "paid": null,
    "releases": [],
    "links": {
@@ -442,7 +442,7 @@
     "guide": [],
     "vndb": "v7014"
    },
-   "lastmod": 1797086880
+   "lastmod": 1797576360
   },
   {
    "id": "v47009",
@@ -481,7 +481,8 @@
    "makers": [
     "Otomate",
     "吉村りりか",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -524,7 +525,7 @@
     ],
     "vndb": "v47009"
    },
-   "lastmod": 1797152880
+   "lastmod": 1797605160
   },
   {
    "id": "v70322",
@@ -605,7 +606,8 @@
    "makers": [
     "Voltage",
     "吉村りりか",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -643,7 +645,7 @@
     ],
     "vndb": "v47769"
    },
-   "lastmod": 1797152880
+   "lastmod": 1797605160
   },
   {
    "id": "v47010",
@@ -1233,7 +1235,7 @@
     "guide": [],
     "vndb": "v63847"
    },
-   "lastmod": 1797143820
+   "lastmod": 1797576000
   },
   {
    "id": "v11093",
@@ -1342,7 +1344,8 @@
    ],
    "makers": [
     "HuneX",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -1366,7 +1369,7 @@
     ],
     "vndb": "v16212"
    },
-   "lastmod": 1792737420
+   "lastmod": 1797604980
   },
   {
    "id": "v8203",
@@ -2879,7 +2882,7 @@
     "guide": [],
     "vndb": "v5233"
    },
-   "lastmod": 1797143700
+   "lastmod": 1797605880
   },
   {
    "id": "v58613",
@@ -3114,7 +3117,7 @@
    ],
    "title": "Re:cord NOAH 忘却のフラクタル",
    "subtitle": "",
-   "released": "2027",
+   "released": "2027-02-25",
    "cover": "https://t.vndb.org/cv.t/36/127336.jpg",
    "status": "wish",
    "tags": [
@@ -3298,7 +3301,8 @@
     }
    ],
    "makers": [
-    "HuneX"
+    "HuneX",
+    "18+"
    ],
    "price": null,
    "low": null,
@@ -3315,7 +3319,7 @@
     "guide": [],
     "vndb": "v30925"
    },
-   "lastmod": 1797146100
+   "lastmod": 1797605040
   },
   {
    "id": "v62928",
@@ -3531,7 +3535,8 @@
    ],
    "makers": [
     "Voltage",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": 138,
    "low": 124.2,
@@ -3559,7 +3564,7 @@
     ],
     "vndb": "v32555"
    },
-   "lastmod": 1795420200
+   "lastmod": 1797605400
   },
   {
    "id": "v51160",
@@ -4047,7 +4052,8 @@
    ],
    "makers": [
     "Otomate",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -4071,7 +4077,7 @@
     ],
     "vndb": "v47013"
    },
-   "lastmod": 1792737300
+   "lastmod": 1797605280
   },
   {
    "id": "v53877",
@@ -4125,7 +4131,7 @@
     ],
     "vndb": "v53877"
    },
-   "lastmod": 1792733340
+   "lastmod": 1797605580
   },
   {
    "id": "v25910",
@@ -4207,7 +4213,8 @@
    ],
    "makers": [
     "Otomate",
-    "欢乐百世"
+    "欢乐百世",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -4231,7 +4238,7 @@
     ],
     "vndb": "v19850"
    },
-   "lastmod": 1792737300
+   "lastmod": 1797605340
   },
   {
    "id": "v59313",
@@ -4307,7 +4314,8 @@
    ],
    "makers": [
     "Broccoli",
-    "GSE"
+    "GSE",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -4331,7 +4339,7 @@
     ],
     "vndb": "v40519"
    },
-   "lastmod": 1792732620
+   "lastmod": 1797605580
   },
   {
    "id": "v21787",
@@ -4371,7 +4379,8 @@
    ],
    "makers": [
     "Otomate",
-    "傑仕登"
+    "傑仕登",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -4395,7 +4404,7 @@
     ],
     "vndb": "v21787"
    },
-   "lastmod": 1792737420
+   "lastmod": 1797604560
   },
   {
    "id": "v24240",
@@ -4431,7 +4440,8 @@
    "makers": [
     "Otomate",
     "吉村りりか",
-    "GSE"
+    "GSE",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -4455,7 +4465,7 @@
     ],
     "vndb": "v24240"
    },
-   "lastmod": 1792737240
+   "lastmod": 1797605220
   },
   {
    "id": "v52279",
@@ -4496,7 +4506,8 @@
    "makers": [
     "Otomate",
     "吉村りりか",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -4513,7 +4524,7 @@
     "guide": [],
     "vndb": "v52279"
    },
-   "lastmod": 1795235280
+   "lastmod": 1797605100
   },
   {
    "id": "v47011",
@@ -4548,7 +4559,8 @@
    ],
    "makers": [
     "Otomate",
-    "傑仕登"
+    "傑仕登",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -4565,7 +4577,7 @@
     "guide": [],
     "vndb": "v47011"
    },
-   "lastmod": 1792733040
+   "lastmod": 1797605100
   },
   {
    "id": "v29251",
@@ -4606,7 +4618,8 @@
    "makers": [
     "Otomate",
     "吉村りりか",
-    "傑仕登"
+    "傑仕登",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -4630,7 +4643,7 @@
     ],
     "vndb": "v29251"
    },
-   "lastmod": 1792737240
+   "lastmod": 1797605400
   },
   {
    "id": "v21783",
@@ -4665,7 +4678,8 @@
    ],
    "makers": [
     "Otomate",
-    "欢乐百世"
+    "欢乐百世",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -4689,7 +4703,7 @@
     ],
     "vndb": "v21783"
    },
-   "lastmod": 1792733040
+   "lastmod": 1797605100
   },
   {
    "id": "v25913",
@@ -4905,7 +4919,8 @@
    ],
    "makers": [
     "Daisy2",
-    "欢乐百世"
+    "欢乐百世",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -4929,7 +4944,7 @@
     ],
     "vndb": "v2089"
    },
-   "lastmod": 1792732920
+   "lastmod": 1797604980
   },
   {
    "id": "v34022",
@@ -4960,7 +4975,8 @@
    "makers": [
     "Otomate",
     "吉村りりか",
-    "GSE"
+    "GSE",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -4984,7 +5000,7 @@
     ],
     "vndb": "v34022"
    },
-   "lastmod": 1792732860
+   "lastmod": 1797604860
   },
   {
    "id": "v47012",
@@ -5020,7 +5036,8 @@
    "makers": [
     "Otomate",
     "吉村りりか",
-    "傑仕登"
+    "傑仕登",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -5044,7 +5061,7 @@
     ],
     "vndb": "v47012"
    },
-   "lastmod": 1792732620
+   "lastmod": 1797604620
   },
   {
    "id": "v34020",
@@ -5138,7 +5155,8 @@
    ],
    "makers": [
     "Otomate",
-    "傑仕登"
+    "傑仕登",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -5162,7 +5180,7 @@
     ],
     "vndb": "v18160"
    },
-   "lastmod": 1792737360
+   "lastmod": 1797605280
   },
   {
    "id": "v12714",
@@ -5250,7 +5268,8 @@
    "makers": [
     "Red",
     "伊东爱",
-    "欢乐百世"
+    "欢乐百世",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -5274,7 +5293,7 @@
     ],
     "vndb": "v10289"
    },
-   "lastmod": 1792731660
+   "lastmod": 1797604620
   },
   {
    "id": "v62317",
@@ -5324,7 +5343,7 @@
    "cover": "https://cdn2.steamgriddb.com/thumb/687a62c5d17f6b941350a6488c98d570.png",
    "status": "wish",
    "tags": [
-    "可以"
+    "要玩"
    ],
    "vote": null,
    "started": "",
@@ -5332,7 +5351,8 @@
    "hours": null,
    "vtags": [],
    "makers": [
-    "NS"
+    "NS",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -5354,7 +5374,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795420440
+   "lastmod": 1797605580
   },
   {
    "id": "a:421046c3-b1fb-80f4-9f5c-e419bd3d4169",
@@ -5375,7 +5395,8 @@
    "hours": null,
    "vtags": [],
    "makers": [
-    "NS"
+    "NS",
+    "12+"
    ],
    "price": null,
    "low": null,
@@ -5397,7 +5418,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1795420500
+   "lastmod": 1797604920
   },
   {
    "id": "a:3db046c3-b1fb-80a4-8517-d75d0cfae17d",
@@ -5586,7 +5607,8 @@
    "hours": null,
    "vtags": [],
    "makers": [
-    "NS"
+    "NS",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -5608,7 +5630,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1792737240
+   "lastmod": 1797605220
   },
   {
    "id": "a:3a5046c3-b1fb-801f-a946-c40cdcd5356c",
@@ -6055,7 +6077,8 @@
    ],
    "makers": [
     "Broccoli",
-    "GSE"
+    "GSE",
+    "15+"
    ],
    "price": null,
    "low": null,
@@ -6079,7 +6102,7 @@
     ],
     "vndb": "v26154"
    },
-   "lastmod": 1792737240
+   "lastmod": 1797605280
   },
   {
    "id": "b:438046c3-b1fb-8168-bb98-c5e5201275f1",
@@ -6290,7 +6313,7 @@
    "title": "雷顿教授与蒸汽新世界",
    "subtitle": "",
    "released": "2026-12-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1797405285",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1797579352",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6602,7 +6625,7 @@
    ],
    "makers": [],
    "price": 198,
-   "low": null,
+   "low": 118.8,
    "paid": null,
    "releases": [],
    "links": {
@@ -6621,7 +6644,7 @@
     "guide": [],
     "vndb": "v1719"
    },
-   "lastmod": 1797154200
+   "lastmod": 1797607740
   },
   {
    "id": "v717",
@@ -6658,7 +6681,7 @@
    ],
    "makers": [],
    "price": 248,
-   "low": null,
+   "low": 149,
    "paid": null,
    "releases": [],
    "links": {
@@ -6677,7 +6700,7 @@
     "guide": [],
     "vndb": "v717"
    },
-   "lastmod": 1797154200
+   "lastmod": 1797576300
   },
   {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
@@ -7039,7 +7062,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797427800
+   "lastmod": 1797576060
   },
   {
    "id": "v69320",
@@ -7452,7 +7475,7 @@
    "title": "死亡游戏调查报告",
    "subtitle": "",
    "released": "2026-09-01",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/a9f5a1af7cb32f570b293758659bc7c40e47808f/library_capsule_schinese_2x.jpg?t=1794816014",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/a9f5a1af7cb32f570b293758659bc7c40e47808f/library_capsule_schinese_2x.jpg?t=1797576406",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7462,7 +7485,7 @@
    "vtags": [],
    "makers": [],
    "price": 18,
-   "low": 16.2,
+   "low": 14.4,
    "paid": null,
    "releases": [],
    "links": {
@@ -7481,7 +7504,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797155280
+   "lastmod": 1797576240
   },
   {
    "id": "b:3f2046c3-b1fb-808b-9834-d5970fb208a1",
@@ -7491,7 +7514,7 @@
    "title": "针影裁梦",
    "subtitle": "",
    "released": "2026-09-21",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/67bf95692d6ae233c5bce44251f815d69f73cc55/library_capsule_schinese_2x.jpg?t=1797447800",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/67bf95692d6ae233c5bce44251f815d69f73cc55/library_capsule_schinese_2x.jpg?t=1797584132",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8354,7 +8377,7 @@
     "guide": [],
     "vndb": "v11179"
    },
-   "lastmod": 1797427860
+   "lastmod": 1797607680
   },
   {
    "id": "v7803",
@@ -8503,7 +8526,7 @@
     "guide": [],
     "vndb": "v31486"
    },
-   "lastmod": 1796972940
+   "lastmod": 1797576000
   },
   {
    "id": "b:39f046c3-b1fb-8072-a4e7-c4e9f110f3a3",
@@ -8708,7 +8731,7 @@
    "title": "少女布丁旅情-  Girls Made Pudding-",
    "subtitle": "",
    "released": "2025-04-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337210/be46111bd5508dc84cacf180893b32935f3367ad/library_600x900_2x.jpg?t=1778657620",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337210/be46111bd5508dc84cacf180893b32935f3367ad/library_600x900_2x.jpg?t=1797563117",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9071,7 +9094,7 @@
    "title": "MoonHack",
    "subtitle": "",
    "released": "2027",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1796721262",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915490/c848bbc680fadf9c460511cfc1de1dccd6c250b5/library_capsule_2x.jpg?t=1797571960",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10377,7 +10400,7 @@
    "title": "Project OC",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489900/d569bcdb864420c83af3676f2cdaa6b033424f36/library_capsule_2x.jpg?t=1796096475",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4489900/d569bcdb864420c83af3676f2cdaa6b033424f36/library_capsule_2x.jpg?t=1797578535",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -11179,7 +11202,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797428280
+   "lastmod": 1797607680
   },
   {
    "id": "v63019",
@@ -11604,7 +11627,7 @@
    "vtags": [],
    "makers": [],
    "price": 36,
-   "low": 25.92,
+   "low": 23.4,
    "paid": null,
    "releases": [],
    "links": {
@@ -11623,7 +11646,7 @@
     "guide": [],
     "vndb": "v46891"
    },
-   "lastmod": 1797427920
+   "lastmod": 1797576180
   },
   {
    "id": "b:2f0046c3-b1fb-805c-a070-d159c719a370",
@@ -14123,7 +14146,7 @@
    "title": "放松时光：与你共享Lo-Fi故事",
    "subtitle": "",
    "released": "2025-11-16",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/1b5ad8544076c2db8ba8810f79737575fef28191/library_capsule_schinese_2x.jpg?t=1797510915",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3548580/1b5ad8544076c2db8ba8810f79737575fef28191/library_capsule_schinese_2x.jpg?t=1797563322",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -14869,7 +14892,7 @@
    "title": "黃昏旅店",
    "subtitle": "誰ソ彼ホテル",
    "released": "2024-01-23",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622260/library_600x900_tchinese_2x.jpg?t=1797482170",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622260/library_600x900_tchinese_2x.jpg?t=1797560787",
    "status": "wish",
    "tags": [],
    "vote": null,
