@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-22T01:58:42.713Z",
+ "updated": "2026-12-23T00:09:29.475Z",
  "items": [
+  {
+   "id": "v51361",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "小偷，女巫，蟾蜍与蘑菇",
+   "subtitle": "The Thief, the Witch, the Toad, and the Mushroom.",
+   "released": "2024-03-22",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233770/library_600x900_2x.jpg?t=1795837508",
+   "status": "done",
+   "tags": [],
+   "vote": 60,
+   "started": "2026-12-23",
+   "finished": "2026-12-23",
+   "hours": 1.3,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    }
+   ],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r172804",
+     "status": 2,
+     "title": "The Thief, the Witch, the Toad, and the Mushroom.",
+     "released": "2026-11-28",
+     "platforms": [
+      "win",
+      "mac"
+     ],
+     "langs": [
+      "en",
+      "zh-Hans"
+     ],
+     "links": [
+      {
+       "label": "Steam",
+       "url": "https://store.steampowered.com/app/2233770/"
+      },
+      {
+       "label": "SteamDB",
+       "url": "https://steamdb.info/app/2233770/info/"
+      },
+      {
+       "label": "Itch.io",
+       "url": "https://jackmcnamee.itch.io/lacuna"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/43e046c3b1fb80f3b2e1dc551d9fab30"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2233770/"
+     }
+    ],
+    "guide": [],
+    "vndb": "v51361"
+   },
+   "lastmod": 1797961020
+  },
   {
    "id": "v26532",
    "sources": [
@@ -193,7 +269,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1797859200
+   "lastmod": 1797948420
   },
   {
    "id": "v19987",
@@ -4152,11 +4228,6 @@
    "hours": null,
    "vtags": [
     {
-     "name": "Cross-dressing",
-     "zh": "异装癖",
-     "color": "#ff00dd"
-    },
-    {
      "name": "Otome Game",
      "zh": "乙女",
      "color": "#fa0000"
@@ -6105,6 +6176,202 @@
    "lastmod": 1797605280
   },
   {
+   "id": "b:43e046c3-b1fb-8119-b5f6-c8117e905367",
+   "sources": [
+    "b"
+   ],
+   "title": "沉星之序",
+   "subtitle": "",
+   "released": "2026-10-08",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/499170/3c644b8edbbe401083a520e3cfc8c7821cf720a8/library_capsule_schinese_2x.jpg?t=1797353099",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 98,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/43e046c3b1fb8119b5f6c8117e905367"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/499170/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797941520
+  },
+  {
+   "id": "b:43e046c3-b1fb-81c6-b092-e9f72adaa164",
+   "sources": [
+    "b"
+   ],
+   "title": "封神演义 逆命承天",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4474280/c191d1fd8db996633eb29868039e9875de2c947c/library_capsule_schinese_2x.jpg?t=1797667707",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/43e046c3b1fb81c6b092e9f72adaa164"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4474280/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797941520
+  },
+  {
+   "id": "b:43e046c3-b1fb-819e-b8b2-e2e49dc71e9c",
+   "sources": [
+    "b"
+   ],
+   "title": "回声之翼",
+   "subtitle": "",
+   "released": "",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858200/4fe127254dbbaeda9f580d9923b8ce6734e21775/library_capsule_2x.jpg?t=1797775505",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/43e046c3b1fb819eb8b2e2e49dc71e9c"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5858200/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797941520
+  },
+  {
+   "id": "b:43e046c3-b1fb-813c-bb3b-c006e5285b2e",
+   "sources": [
+    "b"
+   ],
+   "title": "Where Cards Fall",
+   "subtitle": "",
+   "released": "2021-11-04",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/589450/library_600x900_2x.jpg?t=1636045036",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": 60,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/Where-Cards-Fall-43e046c3b1fb813cbb3bc006e5285b2e"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/589450/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797941460
+  },
+  {
+   "id": "b:43e046c3-b1fb-8157-9ae3-e39ac6b4a4ec",
+   "sources": [
+    "b",
+    "c"
+   ],
+   "title": "Hex Cats",
+   "subtitle": "",
+   "released": "2023-11-17",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660650/library_600x900_2x.jpg?t=1707321251",
+   "status": "done",
+   "tags": [],
+   "vote": null,
+   "started": "2026-12-22",
+   "finished": "2026-12-22",
+   "hours": 1.5,
+   "vtags": [],
+   "makers": [],
+   "price": 11,
+   "low": null,
+   "paid": 6.2,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/Hex-Cats-43e046c3b1fb80d39567ef79eba77d7d"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2660650/"
+     }
+    ],
+    "guide": [],
+    "vndb": ""
+   },
+   "lastmod": 1797948240
+  },
+  {
    "id": "b:438046c3-b1fb-8168-bb98-c5e5201275f1",
    "sources": [
     "b"
@@ -6468,51 +6735,6 @@
    "lastmod": 1797070860
   },
   {
-   "id": "v51361",
-   "sources": [
-    "b"
-   ],
-   "title": "小偷，女巫，蟾蜍与蘑菇",
-   "subtitle": "The Thief, the Witch, the Toad, and the Mushroom.",
-   "released": "2024-03-22",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2233770/library_600x900_2x.jpg?t=1795837508",
-   "status": "wish",
-   "tags": [],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    }
-   ],
-   "makers": [],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/The-Thief-the-Witch-the-Toad-and-the-Mushroom-434046c3b1fb810aa635d1be817dc6c0"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/2233770/"
-     }
-    ],
-    "guide": [],
-    "vndb": "v51361"
-   },
-   "lastmod": 1797343920
-  },
-  {
    "id": "b:432046c3-b1fb-8118-aacb-f0b18fb0a16f",
    "sources": [
     "b"
@@ -6605,7 +6827,7 @@
     "guide": [],
     "vndb": "v1719"
    },
-   "lastmod": 1797856800
+   "lastmod": 1797948480
   },
   {
    "id": "v717",
@@ -6661,7 +6883,7 @@
     "guide": [],
     "vndb": "v717"
    },
-   "lastmod": 1797856800
+   "lastmod": 1797948480
   },
   {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
@@ -7280,7 +7502,7 @@
    "title": "数独：异常管理局",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268400/e853103058698a455ae1b609881282c118fcafb9/library_capsule_schinese_2x.jpg?t=1796351376",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268400/e853103058698a455ae1b609881282c118fcafb9/library_capsule_schinese_2x.jpg?t=1797934901",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10978,7 +11200,7 @@
    "vote": null,
    "started": "2026-03-26",
    "finished": "",
-   "hours": 38.9,
+   "hours": 39.6,
    "vtags": [],
    "makers": [],
    "price": 54,
@@ -11001,7 +11223,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797904500
+   "lastmod": 1797961020
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
@@ -14152,7 +14374,7 @@
    "title": "花火与幽灵少女 - Hanabi and Ghost girl",
    "subtitle": "",
    "released": "2025-02-22",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302540/9541e1761e645e74dc11a4989c448ff1a2b0e856/library_capsule_2x.jpg?t=1784028528",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2302540/9541e1761e645e74dc11a4989c448ff1a2b0e856/library_capsule_2x.jpg?t=1797909629",
    "status": "wish",
    "tags": [],
    "vote": null,
