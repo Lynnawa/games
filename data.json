@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:57:48.954Z",
+ "updated": "2026-12-24T23:54:17.044Z",
  "items": [
   {
    "id": "v51361",
@@ -3496,7 +3496,7 @@
    "title": "主播少女的秘密账号迷宫",
    "subtitle": "配信少女ノ裏垢迷宮",
    "released": "2027-01-29",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078190/2aa1443108269d93c749730a3c5bbad1aa4711aa/library_capsule_2x.jpg?t=1795781459",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078190/2aa1443108269d93c749730a3c5bbad1aa4711aa/library_capsule_2x.jpg?t=1798088307",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -3544,7 +3544,7 @@
    "title": "中二病咨询室：第二现实译者",
    "subtitle": "さとり中二病相談室 -第二現実の翻訳者-",
    "released": "2026-10-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1797759925",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1798100757",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -6261,7 +6261,7 @@
    "title": "回声之翼",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858200/4fe127254dbbaeda9f580d9923b8ce6734e21775/library_capsule_2x.jpg?t=1797775505",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858200/4fe127254dbbaeda9f580d9923b8ce6734e21775/library_capsule_2x.jpg?t=1798099486",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6580,7 +6580,7 @@
    "title": "囚者琥珀",
    "subtitle": "",
    "released": "2027",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352630/697db7e0e4e998c6840b40f415a1f3a5009937f4/library_capsule_schinese_2x.jpg?t=1798014383",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352630/697db7e0e4e998c6840b40f415a1f3a5009937f4/library_capsule_schinese_2x.jpg?t=1798099658",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7424,7 +7424,7 @@
    "title": "破禁",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1797449634",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1798096908",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9511,7 +9511,7 @@
    "title": "开始播放！出租车推理事件簿",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3972170/5e47ca43627373874bb3641e17f8cf55bb7c5662/library_capsule_schinese_2x.jpg?t=1796479704",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3972170/5e47ca43627373874bb3641e17f8cf55bb7c5662/library_capsule_schinese_2x.jpg?t=1798123406",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10101,7 +10101,7 @@
    "title": "扫雷：次世代（Minesweeper: Next-Gen）",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453540/2e366b5b890f6ef2849f29af18faffe1585e7b9c/library_capsule_schinese_2x.jpg?t=1796126792",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453540/2e366b5b890f6ef2849f29af18faffe1585e7b9c/library_capsule_schinese_2x.jpg?t=1798097936",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10622,7 +10622,7 @@
    "title": "喵了个菜！",
    "subtitle": "",
    "released": "2026-05-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201710/c79cdb91aee91b47f3810641d3535a0eae188079/library_capsule_schinese_2x.jpg?t=1793344643",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201710/c79cdb91aee91b47f3810641d3535a0eae188079/library_capsule_schinese_2x.jpg?t=1798101018",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -11200,7 +11200,7 @@
    "vote": null,
    "started": "2026-03-26",
    "finished": "",
-   "hours": 39.6,
+   "hours": 40,
    "vtags": [],
    "makers": [],
    "price": 54,
@@ -11223,7 +11223,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797961020
+   "lastmod": 1798156200
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
