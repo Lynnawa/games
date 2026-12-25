@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:54:17.044Z",
+ "updated": "2026-12-25T23:41:47.411Z",
  "items": [
   {
    "id": "v51361",
@@ -75,7 +75,7 @@
     "guide": [],
     "vndb": "v51361"
    },
-   "lastmod": 1797961020
+   "lastmod": 1798164757
   },
   {
    "id": "v26532",
@@ -1016,48 +1016,6 @@
     "vndb": "v10272"
    },
    "lastmod": 1794388140
-  },
-  {
-   "id": "v68402",
-   "sources": [
-    "vndb",
-    "b"
-   ],
-   "title": "激论激议激辩学生会",
-   "subtitle": "ディスディスディスカッション",
-   "released": "2027-01-28",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057250/cda7a392a6bc648389304aa670353a2bffd65d0b/library_capsule_schinese_2x.jpg?t=1793608717",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [],
-   "makers": [],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/40b046c3b1fb813d8be6f10df09c2e33"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/5057250"
-     }
-    ],
-    "guide": [],
-    "vndb": "v68402"
-   },
-   "lastmod": 1794033960
   },
   {
    "id": "v52276",
@@ -7248,6 +7206,45 @@
    "lastmod": 1797576060
   },
   {
+   "id": "v68402",
+   "sources": [
+    "b"
+   ],
+   "title": "激论激议激辩学生会",
+   "subtitle": "ディスディスディスカッション",
+   "released": "2027-01-28",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057250/cda7a392a6bc648389304aa670353a2bffd65d0b/library_capsule_schinese_2x.jpg?t=1793608717",
+   "status": "wish",
+   "tags": [],
+   "vote": null,
+   "started": "",
+   "finished": "",
+   "hours": null,
+   "vtags": [],
+   "makers": [],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "b",
+      "url": "https://app.notion.com/p/40b046c3b1fb813d8be6f10df09c2e33"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5057250"
+     }
+    ],
+    "guide": [],
+    "vndb": "v68402"
+   },
+   "lastmod": 1794033960
+  },
+  {
    "id": "v69320",
    "sources": [
     "b"
@@ -9238,7 +9235,7 @@
    "title": "无名之诗 Whispers of the Forgotten",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207660/2de25948be19f70de538b1a5f2775221b1438d5b/library_capsule_2x.jpg?t=1794367703",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207660/2de25948be19f70de538b1a5f2775221b1438d5b/library_capsule_2x.jpg?t=1798180578",
    "status": "wish",
    "tags": [],
    "vote": null,
