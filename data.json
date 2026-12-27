@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-25T23:41:47.411Z",
+ "updated": "2026-12-27T23:28:44.114Z",
  "items": [
+  {
+   "id": "v36067",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "冤罪执行游戏Yurukill",
+   "subtitle": "冤罪執行遊戯ユルキル",
+   "released": "2022-07-08",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733840/library_600x900_2x.jpg?t=1769068263",
+   "status": "done",
+   "tags": [],
+   "vote": 20,
+   "started": "2026-06-27",
+   "finished": "2026-12-28",
+   "hours": 8.5,
+   "vtags": [
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": 76,
+   "low": 26.6,
+   "paid": 30.4,
+   "releases": [
+    {
+     "id": "r91683",
+     "status": 2,
+     "title": "Enzai Shikkou Yuugi Yurukill",
+     "released": "2022-07-08",
+     "platforms": [
+      "win"
+     ],
+     "langs": [
+      "de",
+      "en",
+      "fr",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "Official website",
+       "url": "https://yurukill.com/en/"
+      },
+      {
+       "label": "Steam",
+       "url": "https://store.steampowered.com/app/1733840/"
+      },
+      {
+       "label": "SteamDB",
+       "url": "https://steamdb.info/app/1733840/info/"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/Yurukill-3ec046c3b1fb80f2ba39f072936d06a7"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/1733840"
+     }
+    ],
+    "guide": [],
+    "vndb": "v36067"
+   },
+   "lastmod": 1798390080
+  },
   {
    "id": "v51361",
    "sources": [
@@ -1488,86 +1568,6 @@
    "lastmod": 1797856800
   },
   {
-   "id": "v36067",
-   "sources": [
-    "vndb",
-    "b",
-    "c"
-   ],
-   "title": "冤罪执行游戏Yurukill",
-   "subtitle": "冤罪執行遊戯ユルキル",
-   "released": "2022-07-08",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733840/library_600x900_2x.jpg?t=1769068263",
-   "status": "play",
-   "tags": [],
-   "vote": null,
-   "started": "2026-06-27",
-   "finished": "",
-   "hours": 5,
-   "vtags": [
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 76,
-   "low": 26.6,
-   "paid": 30.4,
-   "releases": [
-    {
-     "id": "r91683",
-     "status": 2,
-     "title": "Enzai Shikkou Yuugi Yurukill",
-     "released": "2022-07-08",
-     "platforms": [
-      "win"
-     ],
-     "langs": [
-      "de",
-      "en",
-      "fr",
-      "ja",
-      "ko",
-      "zh-Hans",
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "Official website",
-       "url": "https://yurukill.com/en/"
-      },
-      {
-       "label": "Steam",
-       "url": "https://store.steampowered.com/app/1733840/"
-      },
-      {
-       "label": "SteamDB",
-       "url": "https://steamdb.info/app/1733840/info/"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/Yurukill-3ec046c3b1fb80f2ba39f072936d06a7"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/1733840"
-     }
-    ],
-    "guide": [],
-    "vndb": "v36067"
-   },
-   "lastmod": 1797856800
-  },
-  {
    "id": "v17018",
    "sources": [
     "vndb",
@@ -1832,7 +1832,7 @@
    "title": "魔法少女的魔女审判",
    "subtitle": "魔法少女ノ魔女裁判",
    "released": "2025-07-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/9c8e69f530a1c0d9188b92dcd2abb388156e6ebc/library_600x900_schinese_2x.jpg?t=1797840539",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/9c8e69f530a1c0d9188b92dcd2abb388156e6ebc/library_600x900_schinese_2x.jpg?t=1798311888",
    "status": "done",
    "tags": [],
    "vote": 90,
@@ -6700,7 +6700,7 @@
    "title": "Stuck On Me",
    "subtitle": "",
    "released": "2026-12-10",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1797528386",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1798376336",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -14253,7 +14253,7 @@
    "title": "蜉蝣之国的囚徒",
    "subtitle": "",
    "released": "2026-01-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3880360/36774414ae0a8f4f496a86ca01a304c400ec9fd4/library_capsule_2x.jpg?t=1792086414",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3880360/36774414ae0a8f4f496a86ca01a304c400ec9fd4/library_capsule_2x.jpg?t=1798272688",
    "status": "wish",
    "tags": [],
    "vote": null,
