@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:28:44.114Z",
+ "updated": "2026-12-29T02:46:24.663Z",
  "items": [
   {
    "id": "v36067",
@@ -14,7 +14,7 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733840/library_600x900_2x.jpg?t=1769068263",
    "status": "done",
    "tags": [],
-   "vote": 20,
+   "vote": 30,
    "started": "2026-06-27",
    "finished": "2026-12-28",
    "hours": 8.5,
@@ -79,7 +79,483 @@
     "guide": [],
     "vndb": "v36067"
    },
-   "lastmod": 1798390080
+   "lastmod": 1798437023
+  },
+  {
+   "id": "v47009",
+   "sources": [
+    "vndb",
+    "a",
+    "c"
+   ],
+   "title": "茉莉花之炯 天命胤異傳",
+   "subtitle": "マツリカの炯-kEi- 天命胤異伝",
+   "released": "2024-02-29",
+   "cover": "https://t.vndb.org/cv/80/148880.jpg",
+   "status": "play",
+   "tags": [],
+   "vote": null,
+   "started": "2026-11-21",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    },
+    {
+     "name": "Past China",
+     "zh": "过去的中国",
+     "color": "#006cfa"
+    },
+    {
+     "name": "Sexual Content",
+     "zh": "色情内容",
+     "color": "#ffbb00"
+    }
+   ],
+   "makers": [
+    "Otomate",
+    "吉村りりか",
+    "欢乐百世",
+    "15+"
+   ],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r119913",
+     "status": 2,
+     "title": "Molihua Zhi Jiong Tianmingyin Yi Zhuan",
+     "released": "2024-08-08",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "PlayAsia",
+       "url": "https://www.play-asia.com/13/70hdlv"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/41f046c3b1fb8081a09ae0f9a928b797"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000079372"
+     }
+    ],
+    "guide": [
+     "https://www.bilibili.com/opus/963151587281207320"
+    ],
+    "vndb": "v47009"
+   },
+   "lastmod": 1798436999
+  },
+  {
+   "id": "v47769",
+   "sources": [
+    "vndb",
+    "a",
+    "c"
+   ],
+   "title": "霓虹三國 -Echoes of the Lost-",
+   "subtitle": "ネオンクラッシュ -Echoes of the Lost-",
+   "released": "2025-12-11",
+   "cover": "https://t.vndb.org/cv/57/148857.jpg",
+   "status": "done",
+   "tags": [],
+   "vote": 60,
+   "started": "2026-09-29",
+   "finished": "2026-11-17",
+   "hours": 21,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    },
+    {
+     "name": "Past China",
+     "zh": "过去的中国",
+     "color": "#006cfa"
+    },
+    {
+     "name": "Sex Industry",
+     "zh": "性产业",
+     "color": "#ffbb00"
+    }
+   ],
+   "makers": [
+    "Voltage",
+    "吉村りりか",
+    "欢乐百世",
+    "15+"
+   ],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r150833",
+     "status": 4,
+     "title": "Nihong Sanguo -Echoes of the Lost- Regular Edition",
+     "released": "2026-09-17",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hant"
+     ],
+     "links": []
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/Echoes-of-the-Lost-3ec046c3b1fb808b8ce6c40305f7370e"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000113894"
+     }
+    ],
+    "guide": [
+     "https://www.bilibili.com/opus/1248701611802361888"
+    ],
+    "vndb": "v47769"
+   },
+   "lastmod": 1798436996
+  },
+  {
+   "id": "v47010",
+   "sources": [
+    "vndb",
+    "a",
+    "c"
+   ],
+   "title": "米斯托尼亞的翅望 -The Lost Delight-",
+   "subtitle": "ミストニアの翅望 -The Lost Delight-",
+   "released": "2024-07-18",
+   "cover": "https://t.vndb.org/cv.t/59/148859.jpg",
+   "status": "done",
+   "tags": [],
+   "vote": 70,
+   "started": "2026-09-11",
+   "finished": "2026-09-28",
+   "hours": 29,
+   "vtags": [
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    }
+   ],
+   "makers": [
+    "Otomate",
+    "欢乐百世"
+   ],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r150303",
+     "status": 4,
+     "title": "Mistonia de Chiwang -The Lost Delight- Tongchang Ban",
+     "released": "2025-03-20",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hant"
+     ],
+     "links": []
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/The-Lost-Delight-3ec046c3b1fb80d0bb17ee32cc41701c"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000087219"
+     }
+    ],
+    "guide": [
+     "https://www.bilibili.com/opus/1046382882329722912"
+    ],
+    "vndb": "v47010"
+   },
+   "lastmod": 1798436995
+  },
+  {
+   "id": "v50283",
+   "sources": [
+    "vndb",
+    "a",
+    "b",
+    "c"
+   ],
+   "title": "魔法少女的魔女审判",
+   "subtitle": "魔法少女ノ魔女裁判",
+   "released": "2025-07-18",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/9c8e69f530a1c0d9188b92dcd2abb388156e6ebc/library_600x900_schinese_2x.jpg?t=1798311888",
+   "status": "done",
+   "tags": [],
+   "vote": 90,
+   "started": "2026-09-02",
+   "finished": "2026-09-08",
+   "hours": 15,
+   "vtags": [
+    {
+     "name": "Androgynous Heroine",
+     "zh": "中性女主角",
+     "color": "#ff00dd"
+    },
+    {
+     "name": "No Romance Plot",
+     "zh": "无恋爱剧情",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    },
+    {
+     "name": "Girl x Girl Romance",
+     "zh": "GLg",
+     "color": "#fa0000"
+    }
+   ],
+   "makers": [],
+   "price": 80,
+   "low": 64,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r159416",
+     "status": 4,
+     "title": "Mofa Shaonü De Monü Shenpan",
+     "released": "2026-07-09",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hans",
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "Nintendo (HK)",
+       "url": "https://store.nintendo.com.hk/70010000119697"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/3ec046c3b1fb8033a50ce3d399098fa4"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000119697"
+     },
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3101040"
+     }
+    ],
+    "guide": [],
+    "vndb": "v50283"
+   },
+   "lastmod": 1798436993
+  },
+  {
+   "id": "v25912",
+   "sources": [
+    "vndb",
+    "a",
+    "b",
+    "c"
+   ],
+   "title": "共生邱比特",
+   "subtitle": "キューピット・パラサイト",
+   "released": "2021-12-24",
+   "cover": "https://t.vndb.org/cv/30/150130.jpg",
+   "status": "done",
+   "tags": [],
+   "vote": 50,
+   "started": "2026-08-09",
+   "finished": "2026-08-19",
+   "hours": 42,
+   "vtags": [
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    }
+   ],
+   "makers": [
+    "Otomate",
+    "吉村りりか",
+    "GSE"
+   ],
+   "price": 135,
+   "low": 114,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r81789",
+     "status": 4,
+     "title": "Cupid Parasite -Gongsheng Cupid- Regular Edition",
+     "released": "2021-12-24",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "Official website",
+       "url": "https://hkgse.com/CupidParasite/"
+      },
+      {
+       "label": "PlayAsia",
+       "url": "https://www.play-asia.com/13/70id3p"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/3ec046c3b1fb80449ecdf6623e4f5b38"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000045097"
+     },
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/4245590"
+     }
+    ],
+    "guide": [
+     "https://www.bilibili.com/opus/607767975810799349"
+    ],
+    "vndb": "v25912"
+   },
+   "lastmod": 1798436991
+  },
+  {
+   "id": "v21895",
+   "sources": [
+    "vndb",
+    "a",
+    "c"
+   ],
+   "title": "MAJESTIC☆ MAJOLICAL",
+   "subtitle": "マジェスティック☆マジョリカル",
+   "released": "2018-03-30",
+   "cover": "https://t.vndb.org/cv.t/60/148860.jpg",
+   "status": "done",
+   "tags": [],
+   "vote": 60,
+   "started": "2026-07-29",
+   "finished": "2026-08-01",
+   "hours": 26.1,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    }
+   ],
+   "makers": [
+    "Dazkarat",
+    "GSE"
+   ],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r112122",
+     "status": 4,
+     "title": "MAJESTIC☆MAJOLICAL - Regular Edition",
+     "released": "2024-04-25",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "Official website",
+       "url": "https://asia.hkgse.com/detail/629"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/Majestic-Majolical-3ec046c3b1fb801fa97ae5522744ff8f"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000074889"
+     }
+    ],
+    "guide": [
+     "https://www.bilibili.com/opus/924319920385163287"
+    ],
+    "vndb": "v21895"
+   },
+   "lastmod": 1798436988
   },
   {
    "id": "v51361",
@@ -116,8 +592,8 @@
      "title": "The Thief, the Witch, the Toad, and the Mushroom.",
      "released": "2026-11-28",
      "platforms": [
-      "win",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en",
@@ -434,7 +910,7 @@
     "guide": [],
     "vndb": "v19987"
    },
-   "lastmod": 1798005000
+   "lastmod": 1798467600
   },
   {
    "id": "v18334",
@@ -601,89 +1077,6 @@
    "lastmod": 1797859200
   },
   {
-   "id": "v47009",
-   "sources": [
-    "vndb",
-    "a",
-    "c"
-   ],
-   "title": "茉莉花之炯 天命胤異傳",
-   "subtitle": "マツリカの炯-kEi- 天命胤異伝",
-   "released": "2024-02-29",
-   "cover": "https://t.vndb.org/cv/80/148880.jpg",
-   "status": "play",
-   "tags": [],
-   "vote": null,
-   "started": "2026-11-21",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    },
-    {
-     "name": "Past China",
-     "zh": "过去的中国",
-     "color": "#006cfa"
-    },
-    {
-     "name": "Sexual Content",
-     "zh": "色情内容",
-     "color": "#ffbb00"
-    }
-   ],
-   "makers": [
-    "Otomate",
-    "吉村りりか",
-    "欢乐百世",
-    "15+"
-   ],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r119913",
-     "status": 2,
-     "title": "Molihua Zhi Jiong Tianmingyin Yi Zhuan",
-     "released": "2024-08-08",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "PlayAsia",
-       "url": "https://www.play-asia.com/13/70hdlv"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/41f046c3b1fb8081a09ae0f9a928b797"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000079372"
-     }
-    ],
-    "guide": [
-     "https://www.bilibili.com/opus/963151587281207320"
-    ],
-    "vndb": "v47009"
-   },
-   "lastmod": 1798005540
-  },
-  {
    "id": "v70322",
    "sources": [
     "vndb"
@@ -721,155 +1114,6 @@
    "lastmod": 1794894213
   },
   {
-   "id": "v47769",
-   "sources": [
-    "vndb",
-    "a",
-    "c"
-   ],
-   "title": "霓虹三國 -Echoes of the Lost-",
-   "subtitle": "ネオンクラッシュ -Echoes of the Lost-",
-   "released": "2025-12-11",
-   "cover": "https://t.vndb.org/cv/57/148857.jpg",
-   "status": "done",
-   "tags": [],
-   "vote": 60,
-   "started": "2026-09-29",
-   "finished": "2026-11-17",
-   "hours": 21,
-   "vtags": [
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    },
-    {
-     "name": "Past China",
-     "zh": "过去的中国",
-     "color": "#006cfa"
-    },
-    {
-     "name": "Sex Industry",
-     "zh": "性产业",
-     "color": "#ffbb00"
-    }
-   ],
-   "makers": [
-    "Voltage",
-    "吉村りりか",
-    "欢乐百世",
-    "15+"
-   ],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r150833",
-     "status": 4,
-     "title": "Nihong Sanguo -Echoes of the Lost- Regular Edition",
-     "released": "2026-09-17",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hant"
-     ],
-     "links": []
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/Echoes-of-the-Lost-3ec046c3b1fb808b8ce6c40305f7370e"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000113894"
-     }
-    ],
-    "guide": [
-     "https://www.bilibili.com/opus/1248701611802361888"
-    ],
-    "vndb": "v47769"
-   },
-   "lastmod": 1798005720
-  },
-  {
-   "id": "v47010",
-   "sources": [
-    "vndb",
-    "a",
-    "c"
-   ],
-   "title": "米斯托尼亞的翅望 -The Lost Delight-",
-   "subtitle": "ミストニアの翅望 -The Lost Delight-",
-   "released": "2024-07-18",
-   "cover": "https://t.vndb.org/cv.t/59/148859.jpg",
-   "status": "done",
-   "tags": [],
-   "vote": 70,
-   "started": "2026-09-11",
-   "finished": "2026-09-28",
-   "hours": 29,
-   "vtags": [
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    }
-   ],
-   "makers": [
-    "Otomate",
-    "欢乐百世"
-   ],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r150303",
-     "status": 4,
-     "title": "Mistonia de Chiwang -The Lost Delight- Tongchang Ban",
-     "released": "2025-03-20",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hant"
-     ],
-     "links": []
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/The-Lost-Delight-3ec046c3b1fb80d0bb17ee32cc41701c"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000087219"
-     }
-    ],
-    "guide": [
-     "https://www.bilibili.com/opus/1046382882329722912"
-    ],
-    "vndb": "v47010"
-   },
-   "lastmod": 1798005480
-  },
-  {
    "id": "v70731",
    "sources": [
     "vndb",
@@ -903,8 +1147,8 @@
      "title": "Futaribocchi no Umi",
      "released": "2026-08-13",
      "platforms": [
-      "win",
-      "web"
+      "web",
+      "win"
      ],
      "langs": [
       "ja"
@@ -987,8 +1231,8 @@
      "title": "Love Come Switch",
      "released": "2026-06-07",
      "platforms": [
-      "win",
-      "web"
+      "web",
+      "win"
      ],
      "langs": [
       "ja"
@@ -1315,8 +1559,8 @@
      "title": "Ikekan: Ikemen ni Naru ka Douka Kan de Tsukiau Game",
      "released": "2026-04-25",
      "platforms": [
-      "win",
-      "web"
+      "web",
+      "win"
      ],
      "langs": [
       "ja"
@@ -1727,9 +1971,9 @@
      "title": "Nightmare Neighborhood",
      "released": "2026-09-27",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en"
@@ -1818,250 +2062,6 @@
     ],
     "guide": [],
     "vndb": "v68425"
-   },
-   "lastmod": 1797856800
-  },
-  {
-   "id": "v50283",
-   "sources": [
-    "vndb",
-    "a",
-    "b",
-    "c"
-   ],
-   "title": "魔法少女的魔女审判",
-   "subtitle": "魔法少女ノ魔女裁判",
-   "released": "2025-07-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/9c8e69f530a1c0d9188b92dcd2abb388156e6ebc/library_600x900_schinese_2x.jpg?t=1798311888",
-   "status": "done",
-   "tags": [],
-   "vote": 90,
-   "started": "2026-09-02",
-   "finished": "2026-09-08",
-   "hours": 15,
-   "vtags": [
-    {
-     "name": "Androgynous Heroine",
-     "zh": "中性女主角",
-     "color": "#ff00dd"
-    },
-    {
-     "name": "No Romance Plot",
-     "zh": "无恋爱剧情",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    },
-    {
-     "name": "Girl x Girl Romance",
-     "zh": "GLg",
-     "color": "#fa0000"
-    }
-   ],
-   "makers": [],
-   "price": 80,
-   "low": 64,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r159416",
-     "status": 4,
-     "title": "Mofa Shaonü De Monü Shenpan",
-     "released": "2026-07-09",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hans",
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "Nintendo (HK)",
-       "url": "https://store.nintendo.com.hk/70010000119697"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/3ec046c3b1fb8033a50ce3d399098fa4"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000119697"
-     },
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/3101040"
-     }
-    ],
-    "guide": [],
-    "vndb": "v50283"
-   },
-   "lastmod": 1798005660
-  },
-  {
-   "id": "v21895",
-   "sources": [
-    "vndb",
-    "a",
-    "c"
-   ],
-   "title": "MAJESTIC☆ MAJOLICAL",
-   "subtitle": "マジェスティック☆マジョリカル",
-   "released": "2018-03-30",
-   "cover": "https://t.vndb.org/cv.t/60/148860.jpg",
-   "status": "done",
-   "tags": [],
-   "vote": 60,
-   "started": "2026-07-29",
-   "finished": "2026-08-01",
-   "hours": 26.1,
-   "vtags": [
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    }
-   ],
-   "makers": [
-    "Dazkarat",
-    "GSE"
-   ],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r112122",
-     "status": 4,
-     "title": "MAJESTIC☆MAJOLICAL - Regular Edition",
-     "released": "2024-04-25",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "Official website",
-       "url": "https://asia.hkgse.com/detail/629"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/Majestic-Majolical-3ec046c3b1fb801fa97ae5522744ff8f"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000074889"
-     }
-    ],
-    "guide": [
-     "https://www.bilibili.com/opus/924319920385163287"
-    ],
-    "vndb": "v21895"
-   },
-   "lastmod": 1798005480
-  },
-  {
-   "id": "v25912",
-   "sources": [
-    "vndb",
-    "a",
-    "b",
-    "c"
-   ],
-   "title": "共生邱比特",
-   "subtitle": "キューピット・パラサイト",
-   "released": "2021-12-24",
-   "cover": "https://t.vndb.org/cv/30/150130.jpg",
-   "status": "done",
-   "tags": [],
-   "vote": 50,
-   "started": "2026-08-09",
-   "finished": "2026-08-19",
-   "hours": 42,
-   "vtags": [
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    }
-   ],
-   "makers": [
-    "Otomate",
-    "吉村りりか",
-    "GSE"
-   ],
-   "price": 135,
-   "low": 114,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r81789",
-     "status": 4,
-     "title": "Cupid Parasite -Gongsheng Cupid- Regular Edition",
-     "released": "2021-12-24",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "Official website",
-       "url": "https://hkgse.com/CupidParasite/"
-      },
-      {
-       "label": "PlayAsia",
-       "url": "https://www.play-asia.com/13/70id3p"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/3ec046c3b1fb80449ecdf6623e4f5b38"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000045097"
-     },
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/4245590"
-     }
-    ],
-    "guide": [
-     "https://www.bilibili.com/opus/607767975810799349"
-    ],
-    "vndb": "v25912"
    },
    "lastmod": 1797856800
   },
@@ -2160,9 +2160,9 @@
      "title": "Prison of Lies",
      "released": "2026-07-08",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en",
@@ -2371,9 +2371,9 @@
      "title": "Methods: The Canada Files",
      "released": "2026-03-06",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en",
@@ -2457,9 +2457,9 @@
      "title": "It gets so lonely here",
      "released": "2025-03-08",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "de",
@@ -2945,8 +2945,8 @@
      "title": "Mofashi de Yueding",
      "released": "2024-10-17",
      "platforms": [
-      "ios",
-      "and"
+      "and",
+      "ios"
      ],
      "langs": [
       "zh-Hans",
@@ -2973,8 +2973,8 @@
      "title": "Mahoutsukai no Yakusoku",
      "released": "2019-11-26",
      "platforms": [
-      "ios",
-      "and"
+      "and",
+      "ios"
      ],
      "langs": [
       "ja"
@@ -3502,7 +3502,7 @@
    "title": "中二病咨询室：第二现实译者",
    "subtitle": "さとり中二病相談室 -第二現実の翻訳者-",
    "released": "2026-10-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1798100757",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1798438598",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -3907,7 +3907,7 @@
    ],
    "title": "ドリコの図書艦",
    "subtitle": "",
-   "released": "2027",
+   "released": "2027-04-29",
    "cover": "https://t.vndb.org/cv/58/32458.jpg",
    "status": "wish",
    "tags": [
@@ -4550,10 +4550,12 @@
      }
     ],
     "store": [],
-    "guide": [],
+    "guide": [
+     "https://www.bilibili.com/opus/1285253514341122131"
+    ],
     "vndb": "v52279"
    },
-   "lastmod": 1797605100
+   "lastmod": 1798436400
   },
   {
    "id": "v47011",
@@ -4603,10 +4605,12 @@
      }
     ],
     "store": [],
-    "guide": [],
+    "guide": [
+     "https://www.bilibili.com/opus/1285775477447852086"
+    ],
     "vndb": "v47011"
    },
-   "lastmod": 1797605100
+   "lastmod": 1798435980
   },
   {
    "id": "v29251",
@@ -7538,7 +7542,7 @@
    "title": "言葉遠征 ~~日语学习RPG~~",
    "subtitle": "",
    "released": "2026-09-25",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230220/ad96e98438b4e4c7dd5028b1dced3a2ed5cb0c56/library_capsule_schinese_2x.jpg?t=1797067279",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5230220/cd2ccc2a65100972e6a9accde84ea62d24e16ea7/library_capsule_schinese_2x.jpg?t=1798510050",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7655,7 +7659,7 @@
    "title": "死亡游戏调查报告",
    "subtitle": "",
    "released": "2026-09-01",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/a9f5a1af7cb32f570b293758659bc7c40e47808f/library_capsule_schinese_2x.jpg?t=1797576406",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/a9f5a1af7cb32f570b293758659bc7c40e47808f/library_capsule_schinese_2x.jpg?t=1798440788",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7939,7 +7943,7 @@
    "title": "角色屋 桌面伙伴",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868310/7e00bbb0597b4147e411cbeb491b4c442a0161ef/library_capsule_schinese_2x.jpg?t=1797857534",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868310/7e00bbb0597b4147e411cbeb491b4c442a0161ef/library_capsule_schinese_2x.jpg?t=1798430519",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10059,7 +10063,7 @@
    "title": "灵界奇谈：卧龙",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234660/820c5e1207a637a67c95166862d25656f5ec8737/library_capsule_schinese_2x.jpg?t=1797258252",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234660/820c5e1207a637a67c95166862d25656f5ec8737/library_capsule_schinese_2x.jpg?t=1798432120",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -11197,7 +11201,7 @@
    "vote": null,
    "started": "2026-03-26",
    "finished": "",
-   "hours": 40,
+   "hours": 42.9,
    "vtags": [],
    "makers": [],
    "price": 54,
@@ -11220,7 +11224,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1798156200
+   "lastmod": 1798512000
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
