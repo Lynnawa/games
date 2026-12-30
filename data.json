@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:46:24.663Z",
+ "updated": "2026-12-30T01:10:35.578Z",
  "items": [
   {
    "id": "v36067",
@@ -592,8 +592,8 @@
      "title": "The Thief, the Witch, the Toad, and the Mushroom.",
      "released": "2026-11-28",
      "platforms": [
-      "mac",
-      "win"
+      "win",
+      "mac"
      ],
      "langs": [
       "en",
@@ -784,7 +784,7 @@
    "status": "play",
    "tags": [],
    "vote": null,
-   "started": "",
+   "started": "2026-12-31",
    "finished": "",
    "hours": null,
    "vtags": [
@@ -825,7 +825,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1798005180
+   "lastmod": 1798558620
   },
   {
    "id": "v19987",
@@ -1021,7 +1021,7 @@
     "guide": [],
     "vndb": "v7679"
    },
-   "lastmod": 1797859200
+   "lastmod": 1798562280
   },
   {
    "id": "v7014",
@@ -1074,7 +1074,7 @@
     "guide": [],
     "vndb": "v7014"
    },
-   "lastmod": 1797859200
+   "lastmod": 1798562280
   },
   {
    "id": "v70322",
@@ -1147,8 +1147,8 @@
      "title": "Futaribocchi no Umi",
      "released": "2026-08-13",
      "platforms": [
-      "web",
-      "win"
+      "win",
+      "web"
      ],
      "langs": [
       "ja"
@@ -1231,8 +1231,8 @@
      "title": "Love Come Switch",
      "released": "2026-06-07",
      "platforms": [
-      "web",
-      "win"
+      "win",
+      "web"
      ],
      "langs": [
       "ja"
@@ -1559,8 +1559,8 @@
      "title": "Ikekan: Ikemen ni Naru ka Douka Kan de Tsukiau Game",
      "released": "2026-04-25",
      "platforms": [
-      "web",
-      "win"
+      "win",
+      "web"
      ],
      "langs": [
       "ja"
@@ -1593,7 +1593,7 @@
     "guide": [],
     "vndb": "v63847"
    },
-   "lastmod": 1797856800
+   "lastmod": 1798562100
   },
   {
    "id": "v11093",
@@ -1971,9 +1971,9 @@
      "title": "Nightmare Neighborhood",
      "released": "2026-09-27",
      "platforms": [
+      "win",
       "lin",
-      "mac",
-      "win"
+      "mac"
      ],
      "langs": [
       "en"
@@ -2160,9 +2160,9 @@
      "title": "Prison of Lies",
      "released": "2026-07-08",
      "platforms": [
+      "win",
       "lin",
-      "mac",
-      "win"
+      "mac"
      ],
      "langs": [
       "en",
@@ -2371,9 +2371,9 @@
      "title": "Methods: The Canada Files",
      "released": "2026-03-06",
      "platforms": [
+      "win",
       "lin",
-      "mac",
-      "win"
+      "mac"
      ],
      "langs": [
       "en",
@@ -2457,9 +2457,9 @@
      "title": "It gets so lonely here",
      "released": "2025-03-08",
      "platforms": [
+      "win",
       "lin",
-      "mac",
-      "win"
+      "mac"
      ],
      "langs": [
       "de",
@@ -2945,8 +2945,8 @@
      "title": "Mofashi de Yueding",
      "released": "2024-10-17",
      "platforms": [
-      "and",
-      "ios"
+      "ios",
+      "and"
      ],
      "langs": [
       "zh-Hans",
@@ -2973,8 +2973,8 @@
      "title": "Mahoutsukai no Yakusoku",
      "released": "2019-11-26",
      "platforms": [
-      "and",
-      "ios"
+      "ios",
+      "and"
      ],
      "langs": [
       "ja"
@@ -3454,7 +3454,7 @@
    "title": "主播少女的秘密账号迷宫",
    "subtitle": "配信少女ノ裏垢迷宮",
    "released": "2027-01-29",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078190/2aa1443108269d93c749730a3c5bbad1aa4711aa/library_capsule_2x.jpg?t=1798088307",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078190/2aa1443108269d93c749730a3c5bbad1aa4711aa/library_capsule_2x.jpg?t=1798545047",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -3502,7 +3502,7 @@
    "title": "中二病咨询室：第二现实译者",
    "subtitle": "さとり中二病相談室 -第二現実の翻訳者-",
    "released": "2026-10-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1798438598",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3794700/d8b438fc566622802749fa1ce1d86d7473182782/library_capsule_schinese_2x.jpg?t=1798558966",
    "status": "wish",
    "tags": [
     "VNDB愿望单"
@@ -6503,7 +6503,7 @@
    "title": "雷顿教授与蒸汽新世界",
    "subtitle": "",
    "released": "2026-12-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1797579352",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/15b2301abc903e5025317b49b7a535c3438b9398/library_capsule_schinese_2x.jpg?t=1798518470",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -6748,7 +6748,7 @@
    "status": "play",
    "tags": [],
    "vote": null,
-   "started": "",
+   "started": "2026-12-31",
    "finished": "",
    "hours": null,
    "vtags": [
@@ -6789,7 +6789,7 @@
     "guide": [],
     "vndb": "v1719"
    },
-   "lastmod": 1798005360
+   "lastmod": 1798558620
   },
   {
    "id": "v717",
@@ -6804,7 +6804,7 @@
    "status": "play",
    "tags": [],
    "vote": null,
-   "started": "",
+   "started": "2026-12-31",
    "finished": "",
    "hours": null,
    "vtags": [
@@ -6845,7 +6845,7 @@
     "guide": [],
     "vndb": "v717"
    },
-   "lastmod": 1798005300
+   "lastmod": 1798558620
   },
   {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
@@ -7425,7 +7425,7 @@
    "title": "破禁",
    "subtitle": "",
    "released": "TBA",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1798096908",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4051540/68ce25e9e8a4d95f313e4a8f36fa23c5c972d8d7/library_capsule_schinese_2x.jpg?t=1798518238",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7943,7 +7943,7 @@
    "title": "角色屋 桌面伙伴",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868310/7e00bbb0597b4147e411cbeb491b4c442a0161ef/library_capsule_schinese_2x.jpg?t=1798430519",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868310/7e00bbb0597b4147e411cbeb491b4c442a0161ef/library_capsule_schinese_2x.jpg?t=1798527013",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8061,7 +8061,7 @@
    "title": "欢迎来到魔王城",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357950/a23c549a2c29482dd9c3949c2a25665a0ed91db2/library_capsule_schinese_2x.jpg?t=1796868945",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357950/a23c549a2c29482dd9c3949c2a25665a0ed91db2/library_capsule_schinese_2x.jpg?t=1798528614",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8561,7 +8561,7 @@
     "guide": [],
     "vndb": "v11179"
    },
-   "lastmod": 1797848040
+   "lastmod": 1798563180
   },
   {
    "id": "v7803",
@@ -10780,7 +10780,7 @@
    "title": "送小羊回家",
    "subtitle": "",
    "released": "2014-02-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259810/library_600x900_2x.jpg?t=1781168736",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259810/library_600x900_2x.jpg?t=1798586728",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -11201,7 +11201,7 @@
    "vote": null,
    "started": "2026-03-26",
    "finished": "",
-   "hours": 42.9,
+   "hours": 43,
    "vtags": [],
    "makers": [],
    "price": 54,
@@ -11224,7 +11224,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1798512000
+   "lastmod": 1798592340
   },
   {
    "id": "b:311046c3-b1fb-80e4-b840-f56a88b2857a",
@@ -11392,7 +11392,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797859260
+   "lastmod": 1798563420
   },
   {
    "id": "v63019",
@@ -12332,7 +12332,7 @@
    "title": "橘香仲夏",
    "subtitle": "",
    "released": "2027-01-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1797305225",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1798518749",
    "status": "wish",
    "tags": [],
    "vote": null,
