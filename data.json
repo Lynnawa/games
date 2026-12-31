@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:10:35.578Z",
+ "updated": "2026-12-31T00:52:53.325Z",
  "items": [
   {
    "id": "v36067",
@@ -97,7 +97,7 @@
    "vote": null,
    "started": "2026-11-21",
    "finished": "",
-   "hours": null,
+   "hours": 18.5,
    "vtags": [
     {
      "name": "Otome Game",
@@ -162,7 +162,7 @@
     ],
     "vndb": "v47009"
    },
-   "lastmod": 1798436999
+   "lastmod": 1798646760
   },
   {
    "id": "v47769",
@@ -5468,7 +5468,7 @@
    "vote": null,
    "started": "2026-11-18",
    "finished": "",
-   "hours": 97.5,
+   "hours": 105,
    "vtags": [],
    "makers": [
     "NS"
@@ -6704,7 +6704,7 @@
    "title": "Stuck On Me",
    "subtitle": "",
    "released": "2026-12-10",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1798376336",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/673d0f7b2a4bc4cbc2b699275333e1d351b91e4b/library_capsule_2x.jpg?t=1798659898",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8561,7 +8561,7 @@
     "guide": [],
     "vndb": "v11179"
    },
-   "lastmod": 1798563180
+   "lastmod": 1798625160
   },
   {
    "id": "v7803",
@@ -12042,7 +12042,7 @@
    "title": "万词破 - 单词女友",
    "subtitle": "",
    "released": "2026-05-28",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981560/7c581cdd1d62a9204109e073b57fbde7b15369f7/library_capsule_2x.jpg?t=1780509395",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1981560/7c581cdd1d62a9204109e073b57fbde7b15369f7/library_capsule_2x.jpg?t=1798643488",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -12332,7 +12332,7 @@
    "title": "橘香仲夏",
    "subtitle": "",
    "released": "2027-01-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1798518749",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1798613409",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -13534,7 +13534,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1780499760
+   "lastmod": 1798647600
   },
   {
    "id": "v58104",
@@ -14064,7 +14064,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797847860
+   "lastmod": 1798647660
   },
   {
    "id": "b:2b5046c3-b1fb-80a8-b14f-e9b76f5e7b8d",
