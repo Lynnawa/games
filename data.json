@@ -1,6 +1,384 @@
 {
- "updated": "2026-12-31T00:52:53.325Z",
+ "updated": "2027-01-01T01:10:55.666Z",
  "items": [
+  {
+   "id": "v711",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "逆转裁判",
+   "subtitle": "逆転裁判",
+   "released": "2004-01-23",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900_2x.jpg?t=1768866317",
+   "status": "play",
+   "tags": [],
+   "vote": null,
+   "started": "2026-12-31",
+   "finished": "",
+   "hours": 3.9,
+   "vtags": [
+    {
+     "name": "No Romance Plot",
+     "zh": "无恋爱剧情",
+     "color": "#43fa00"
+    },
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": 148,
+   "low": null,
+   "paid": 34.25,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/3-435046c3b1fb80e5bf3af9191ceed67d"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/787480/"
+     }
+    ],
+    "guide": [],
+    "vndb": "v711"
+   },
+   "lastmod": 1798765200
+  },
+  {
+   "id": "v7014",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "弹丸论破 希望的学园与绝望的高中生",
+   "subtitle": "ダンガンロンパ 希望の学園と絶望の高校生",
+   "released": "2016-02-18",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413410/library_600x900_tchinese_2x.jpg?t=1781085607",
+   "status": "play",
+   "tags": [],
+   "vote": null,
+   "started": "2026-12-31",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": 68,
+   "low": 36.72,
+   "paid": 6.12,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/447046c3b1fb806bb943d248fa211278"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/413410"
+     }
+    ],
+    "guide": [],
+    "vndb": "v7014"
+   },
+   "lastmod": 1798765200
+  },
+  {
+   "id": "v7679",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "超级弹丸论破2 再见绝望学园",
+   "subtitle": "スーパーダンガンロンパ2 さよなら絶望学園",
+   "released": "2016-04-18",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413420/library_600x900_tchinese_2x.jpg?t=1781085654",
+   "status": "play",
+   "tags": [],
+   "vote": null,
+   "started": "2026-12-31",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "More Than Seven Heroes",
+     "zh": "超过七位男主角",
+     "color": "#43fa00"
+    },
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Protagonist with Voice Acting",
+     "zh": "有配音的主人公",
+     "color": "#ff00dd"
+    }
+   ],
+   "makers": [],
+   "price": 68,
+   "low": null,
+   "paid": 30.6,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/2-447046c3b1fb80e7beb5e882fa87d298"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/413420/"
+     }
+    ],
+    "guide": [],
+    "vndb": "v7679"
+   },
+   "lastmod": 1798765140
+  },
+  {
+   "id": "v18267",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "逆转裁判6",
+   "subtitle": "逆転裁判6",
+   "released": "2016-06-09",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/library_600x900_schinese_2x.jpg?t=1791439477",
+   "status": "play",
+   "tags": [],
+   "vote": null,
+   "started": "2026-12-31",
+   "finished": "",
+   "hours": null,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    }
+   ],
+   "makers": [],
+   "price": 248,
+   "low": 149,
+   "paid": 114.75,
+   "releases": [],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/6-435046c3b1fb80ce843df82b1eb70ab4"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/2187220/"
+     }
+    ],
+    "guide": [],
+    "vndb": "v18267"
+   },
+   "lastmod": 1798765200
+  },
+  {
+   "id": "v8203",
+   "sources": [
+    "vndb",
+    "b",
+    "c"
+   ],
+   "title": "圣灵家族",
+   "subtitle": "アルカナ・ファミリア",
+   "released": "2026-02-05",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532400/0201517f7a689d681fbf888f55e002bec7093852/library_600x900_schinese_2x.jpg?t=1796187577",
+   "status": "done",
+   "tags": [],
+   "vote": 70,
+   "started": "2026-06-27",
+   "finished": "2026-07-10",
+   "hours": 19.3,
+   "vtags": [
+    {
+     "name": "No Sexual Content",
+     "zh": "无色情内容",
+     "color": "#43fa00"
+    },
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    }
+   ],
+   "makers": [],
+   "price": 186,
+   "low": 93,
+   "paid": 93,
+   "releases": [
+    {
+     "id": "r128715",
+     "status": 2,
+     "title": "Arcana Famiglia Rinato",
+     "released": "2026-02-05",
+     "platforms": [
+      "win"
+     ],
+     "langs": [
+      "en",
+      "ja",
+      "zh-Hans",
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "Official website",
+       "url": "https://dramaticcreate.com/af_rinato/"
+      },
+      {
+       "label": "Steam",
+       "url": "https://store.steampowered.com/app/3532400/"
+      },
+      {
+       "label": "SteamDB",
+       "url": "https://steamdb.info/app/3532400/info/"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/Rinato-3ec046c3b1fb8056a557c6afe0c9c7fa"
+     }
+    ],
+    "store": [
+     {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/3532400"
+     }
+    ],
+    "guide": [],
+    "vndb": "v8203"
+   },
+   "lastmod": 1798695677
+  },
+  {
+   "id": "v47009",
+   "sources": [
+    "vndb",
+    "a",
+    "c"
+   ],
+   "title": "茉莉花之炯 天命胤異傳",
+   "subtitle": "マツリカの炯-kEi- 天命胤異伝",
+   "released": "2024-02-29",
+   "cover": "https://t.vndb.org/cv/80/148880.jpg",
+   "status": "done",
+   "tags": [],
+   "vote": 70,
+   "started": "2026-11-21",
+   "finished": "2026-12-31",
+   "hours": 30,
+   "vtags": [
+    {
+     "name": "Otome Game",
+     "zh": "乙女",
+     "color": "#fa0000"
+    },
+    {
+     "name": "Past China",
+     "zh": "过去的中国",
+     "color": "#006cfa"
+    },
+    {
+     "name": "Sexual Content",
+     "zh": "色情内容",
+     "color": "#ffbb00"
+    }
+   ],
+   "makers": [
+    "Otomate",
+    "吉村りりか",
+    "欢乐百世",
+    "15+"
+   ],
+   "price": null,
+   "low": null,
+   "paid": null,
+   "releases": [
+    {
+     "id": "r119913",
+     "status": 4,
+     "title": "Molihua Zhi Jiong Tianmingyin Yi Zhuan",
+     "released": "2024-08-08",
+     "platforms": [
+      "swi"
+     ],
+     "langs": [
+      "zh-Hant"
+     ],
+     "links": [
+      {
+       "label": "PlayAsia",
+       "url": "https://www.play-asia.com/13/70hdlv"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "notion": [
+     {
+      "src": "c",
+      "url": "https://app.notion.com/p/41f046c3b1fb8081a09ae0f9a928b797"
+     }
+    ],
+    "store": [
+     {
+      "label": "NS",
+      "url": "https://store.nintendo.com.hk/70010000079372"
+     }
+    ],
+    "guide": [
+     "https://www.bilibili.com/opus/963151587281207320"
+    ],
+    "vndb": "v47009"
+   },
+   "lastmod": 1798706520
+  },
   {
    "id": "v36067",
    "sources": [
@@ -80,89 +458,6 @@
     "vndb": "v36067"
    },
    "lastmod": 1798437023
-  },
-  {
-   "id": "v47009",
-   "sources": [
-    "vndb",
-    "a",
-    "c"
-   ],
-   "title": "茉莉花之炯 天命胤異傳",
-   "subtitle": "マツリカの炯-kEi- 天命胤異伝",
-   "released": "2024-02-29",
-   "cover": "https://t.vndb.org/cv/80/148880.jpg",
-   "status": "play",
-   "tags": [],
-   "vote": null,
-   "started": "2026-11-21",
-   "finished": "",
-   "hours": 18.5,
-   "vtags": [
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    },
-    {
-     "name": "Past China",
-     "zh": "过去的中国",
-     "color": "#006cfa"
-    },
-    {
-     "name": "Sexual Content",
-     "zh": "色情内容",
-     "color": "#ffbb00"
-    }
-   ],
-   "makers": [
-    "Otomate",
-    "吉村りりか",
-    "欢乐百世",
-    "15+"
-   ],
-   "price": null,
-   "low": null,
-   "paid": null,
-   "releases": [
-    {
-     "id": "r119913",
-     "status": 2,
-     "title": "Molihua Zhi Jiong Tianmingyin Yi Zhuan",
-     "released": "2024-08-08",
-     "platforms": [
-      "swi"
-     ],
-     "langs": [
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "PlayAsia",
-       "url": "https://www.play-asia.com/13/70hdlv"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/41f046c3b1fb8081a09ae0f9a928b797"
-     }
-    ],
-    "store": [
-     {
-      "label": "NS",
-      "url": "https://store.nintendo.com.hk/70010000079372"
-     }
-    ],
-    "guide": [
-     "https://www.bilibili.com/opus/963151587281207320"
-    ],
-    "vndb": "v47009"
-   },
-   "lastmod": 1798646760
   },
   {
    "id": "v47769",
@@ -479,7 +774,7 @@
     ],
     "vndb": "v25912"
    },
-   "lastmod": 1798436991
+   "lastmod": 1798739700
   },
   {
    "id": "v21895",
@@ -771,63 +1066,6 @@
    "lastmod": 1797372587
   },
   {
-   "id": "v711",
-   "sources": [
-    "vndb",
-    "b",
-    "c"
-   ],
-   "title": "逆转裁判",
-   "subtitle": "逆転裁判",
-   "released": "2004-01-23",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900_2x.jpg?t=1768866317",
-   "status": "play",
-   "tags": [],
-   "vote": null,
-   "started": "2026-12-31",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Romance Plot",
-     "zh": "无恋爱剧情",
-     "color": "#43fa00"
-    },
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 148,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/3-435046c3b1fb80e5bf3af9191ceed67d"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/787480/"
-     }
-    ],
-    "guide": [],
-    "vndb": "v711"
-   },
-   "lastmod": 1798558620
-  },
-  {
    "id": "v19987",
    "sources": [
     "vndb",
@@ -964,117 +1202,6 @@
     "vndb": "v18334"
    },
    "lastmod": 1797147180
-  },
-  {
-   "id": "v7679",
-   "sources": [
-    "vndb",
-    "b"
-   ],
-   "title": "超级弹丸论破2 再见绝望学园",
-   "subtitle": "スーパーダンガンロンパ2 さよなら絶望学園",
-   "released": "2016-04-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413420/library_600x900_tchinese_2x.jpg?t=1781085654",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "More Than Seven Heroes",
-     "zh": "超过七位男主角",
-     "color": "#43fa00"
-    },
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 68,
-   "low": null,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/2-434046c3b1fb813baef1df56ce806de3"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/413420/"
-     }
-    ],
-    "guide": [],
-    "vndb": "v7679"
-   },
-   "lastmod": 1798562280
-  },
-  {
-   "id": "v7014",
-   "sources": [
-    "vndb",
-    "b"
-   ],
-   "title": "弹丸论破 希望的学园与绝望的高中生",
-   "subtitle": "ダンガンロンパ 希望の学園と絶望の高校生",
-   "released": "2016-02-18",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413410/library_600x900_tchinese_2x.jpg?t=1781085607",
-   "status": "wish",
-   "tags": [
-    "VNDB愿望单"
-   ],
-   "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 68,
-   "low": 36.72,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "b",
-      "url": "https://app.notion.com/p/402046c3b1fb817b80e9cb41d04a7516"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/413410"
-     }
-    ],
-    "guide": [],
-    "vndb": "v7014"
-   },
-   "lastmod": 1798562280
   },
   {
    "id": "v70322",
@@ -1593,7 +1720,7 @@
     "guide": [],
     "vndb": "v63847"
    },
-   "lastmod": 1798562100
+   "lastmod": 1798739700
   },
   {
    "id": "v11093",
@@ -1728,88 +1855,6 @@
     "vndb": "v16212"
    },
    "lastmod": 1797604980
-  },
-  {
-   "id": "v8203",
-   "sources": [
-    "vndb",
-    "b",
-    "c"
-   ],
-   "title": "圣灵家族",
-   "subtitle": "アルカナ・ファミリア",
-   "released": "2026-02-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3532400/0201517f7a689d681fbf888f55e002bec7093852/library_600x900_schinese_2x.jpg?t=1796187577",
-   "status": "done",
-   "tags": [],
-   "vote": 80,
-   "started": "2026-06-27",
-   "finished": "2026-07-10",
-   "hours": 19.3,
-   "vtags": [
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Otome Game",
-     "zh": "乙女",
-     "color": "#fa0000"
-    }
-   ],
-   "makers": [],
-   "price": 186,
-   "low": 93,
-   "paid": 93,
-   "releases": [
-    {
-     "id": "r128715",
-     "status": 2,
-     "title": "Arcana Famiglia Rinato",
-     "released": "2026-02-05",
-     "platforms": [
-      "win"
-     ],
-     "langs": [
-      "en",
-      "ja",
-      "zh-Hans",
-      "zh-Hant"
-     ],
-     "links": [
-      {
-       "label": "Official website",
-       "url": "https://dramaticcreate.com/af_rinato/"
-      },
-      {
-       "label": "Steam",
-       "url": "https://store.steampowered.com/app/3532400/"
-      },
-      {
-       "label": "SteamDB",
-       "url": "https://steamdb.info/app/3532400/info/"
-      }
-     ]
-    }
-   ],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/Rinato-3ec046c3b1fb8056a557c6afe0c9c7fa"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/3532400"
-     }
-    ],
-    "guide": [],
-    "vndb": "v8203"
-   },
-   "lastmod": 1797856800
   },
   {
    "id": "v17018",
@@ -3395,7 +3440,7 @@
     "guide": [],
     "vndb": "v62928"
    },
-   "lastmod": 1792583100
+   "lastmod": 1798739580
   },
   {
    "id": "v56862",
@@ -6792,62 +6837,6 @@
    "lastmod": 1798558620
   },
   {
-   "id": "v717",
-   "sources": [
-    "b",
-    "c"
-   ],
-   "title": "逆转裁判4",
-   "subtitle": "逆転裁判4",
-   "released": "2016-06-09",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187220/library_600x900_schinese_2x.jpg?t=1791439477",
-   "status": "play",
-   "tags": [],
-   "vote": null,
-   "started": "2026-12-31",
-   "finished": "",
-   "hours": null,
-   "vtags": [
-    {
-     "name": "No Romance Plot",
-     "zh": "无恋爱剧情",
-     "color": "#43fa00"
-    },
-    {
-     "name": "No Sexual Content",
-     "zh": "无色情内容",
-     "color": "#43fa00"
-    },
-    {
-     "name": "Protagonist with Voice Acting",
-     "zh": "有配音的主人公",
-     "color": "#ff00dd"
-    }
-   ],
-   "makers": [],
-   "price": 248,
-   "low": 149,
-   "paid": null,
-   "releases": [],
-   "links": {
-    "notion": [
-     {
-      "src": "c",
-      "url": "https://app.notion.com/p/6-435046c3b1fb80ce843df82b1eb70ab4"
-     }
-    ],
-    "store": [
-     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/2187220/"
-     }
-    ],
-    "guide": [],
-    "vndb": "v717"
-   },
-   "lastmod": 1798558620
-  },
-  {
    "id": "b:421046c3-b1fb-8184-a85d-f73e56b58402",
    "sources": [
     "b"
@@ -7503,7 +7492,7 @@
    "title": "数独：异常管理局",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268400/e853103058698a455ae1b609881282c118fcafb9/library_capsule_schinese_2x.jpg?t=1797934901",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5268400/e853103058698a455ae1b609881282c118fcafb9/library_capsule_schinese_2x.jpg?t=1798684008",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -7654,29 +7643,30 @@
   {
    "id": "b:3f2046c3-b1fb-8051-be6e-cf8f2ccd25dd",
    "sources": [
-    "b"
+    "b",
+    "c"
    ],
    "title": "死亡游戏调查报告",
    "subtitle": "",
    "released": "2026-09-01",
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/a9f5a1af7cb32f570b293758659bc7c40e47808f/library_capsule_schinese_2x.jpg?t=1798440788",
-   "status": "wish",
+   "status": "done",
    "tags": [],
    "vote": null,
-   "started": "",
-   "finished": "",
-   "hours": null,
+   "started": "2026-12-31",
+   "finished": "2026-12-31",
+   "hours": 1.9,
    "vtags": [],
    "makers": [],
    "price": 18,
    "low": 14.4,
-   "paid": null,
+   "paid": 14.4,
    "releases": [],
    "links": {
     "notion": [
      {
-      "src": "b",
-      "url": "https://app.notion.com/p/3f2046c3b1fb8051be6ecf8f2ccd25dd"
+      "src": "c",
+      "url": "https://app.notion.com/p/447046c3b1fb80f5b315f1080b461522"
      }
     ],
     "store": [
@@ -7688,7 +7678,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1797841140
+   "lastmod": 1798716240
   },
   {
    "id": "b:3f2046c3-b1fb-808b-9834-d5970fb208a1",
@@ -7943,7 +7933,7 @@
    "title": "角色屋 桌面伙伴",
    "subtitle": "",
    "released": "",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868310/7e00bbb0597b4147e411cbeb491b4c442a0161ef/library_capsule_schinese_2x.jpg?t=1798527013",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868310/7e00bbb0597b4147e411cbeb491b4c442a0161ef/library_capsule_schinese_2x.jpg?t=1798706660",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8710,7 +8700,7 @@
     "guide": [],
     "vndb": "v31486"
    },
-   "lastmod": 1797761040
+   "lastmod": 1798739580
   },
   {
    "id": "b:39f046c3-b1fb-8072-a4e7-c4e9f110f3a3",
@@ -8720,7 +8710,7 @@
    "title": "Sill Cats",
    "subtitle": "",
    "released": "2026-05-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1797441120",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1798722334",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9385,7 +9375,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1789015140
+   "lastmod": 1798739700
   },
   {
    "id": "b:39f046c3-b1fb-80e5-ab72-c7cc21c0d1ec",
@@ -10332,7 +10322,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1796874180
+   "lastmod": 1798739700
   },
   {
    "id": "b:374046c3-b1fb-805e-aed4-c80bef442c83",
@@ -10780,7 +10770,7 @@
    "title": "送小羊回家",
    "subtitle": "",
    "released": "2014-02-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259810/library_600x900_2x.jpg?t=1798586728",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259810/library_600x900_2x.jpg?t=1798732347",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -11560,7 +11550,7 @@
     "guide": [],
     "vndb": ""
    },
-   "lastmod": 1789015680
+   "lastmod": 1798739700
   },
   {
    "id": "b:2fd046c3-b1fb-80a2-94ec-c204e4b7c4bd",
@@ -12332,7 +12322,7 @@
    "title": "橘香仲夏",
    "subtitle": "",
    "released": "2027-01-05",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1798613409",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725830/559bf4526e90d8a1fec2da68808218ad2817187e/library_capsule_2x.jpg?t=1798709327",
    "status": "wish",
    "tags": [],
    "vote": null,
