@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:10:55.666Z",
+ "updated": "2027-01-02T01:03:50.571Z",
  "items": [
   {
    "id": "v711",
@@ -17,7 +17,7 @@
    "vote": null,
    "started": "2026-12-31",
    "finished": "",
-   "hours": 3.9,
+   "hours": 14.7,
    "vtags": [
     {
      "name": "No Romance Plot",
@@ -56,7 +56,7 @@
     "guide": [],
     "vndb": "v711"
    },
-   "lastmod": 1798765200
+   "lastmod": 1798851420
   },
   {
    "id": "v7014",
@@ -377,7 +377,7 @@
     ],
     "vndb": "v47009"
    },
-   "lastmod": 1798706520
+   "lastmod": 1798700040
   },
   {
    "id": "v36067",
@@ -887,8 +887,8 @@
      "title": "The Thief, the Witch, the Toad, and the Mushroom.",
      "released": "2026-11-28",
      "platforms": [
-      "win",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en",
@@ -1274,8 +1274,8 @@
      "title": "Futaribocchi no Umi",
      "released": "2026-08-13",
      "platforms": [
-      "win",
-      "web"
+      "web",
+      "win"
      ],
      "langs": [
       "ja"
@@ -1358,8 +1358,8 @@
      "title": "Love Come Switch",
      "released": "2026-06-07",
      "platforms": [
-      "win",
-      "web"
+      "web",
+      "win"
      ],
      "langs": [
       "ja"
@@ -1686,8 +1686,8 @@
      "title": "Ikekan: Ikemen ni Naru ka Douka Kan de Tsukiau Game",
      "released": "2026-04-25",
      "platforms": [
-      "win",
-      "web"
+      "web",
+      "win"
      ],
      "langs": [
       "ja"
@@ -2016,9 +2016,9 @@
      "title": "Nightmare Neighborhood",
      "released": "2026-09-27",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en"
@@ -2205,9 +2205,9 @@
      "title": "Prison of Lies",
      "released": "2026-07-08",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en",
@@ -2416,9 +2416,9 @@
      "title": "Methods: The Canada Files",
      "released": "2026-03-06",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "en",
@@ -2502,9 +2502,9 @@
      "title": "It gets so lonely here",
      "released": "2025-03-08",
      "platforms": [
-      "win",
       "lin",
-      "mac"
+      "mac",
+      "win"
      ],
      "langs": [
       "de",
@@ -2990,8 +2990,8 @@
      "title": "Mofashi de Yueding",
      "released": "2024-10-17",
      "platforms": [
-      "ios",
-      "and"
+      "and",
+      "ios"
      ],
      "langs": [
       "zh-Hans",
@@ -3018,8 +3018,8 @@
      "title": "Mahoutsukai no Yakusoku",
      "released": "2019-11-26",
      "platforms": [
-      "ios",
-      "and"
+      "and",
+      "ios"
      ],
      "langs": [
       "ja"
@@ -7330,7 +7330,7 @@
    "title": "虚拟主播的无尽安可",
    "subtitle": "VIRTUAL ENCORE",
    "released": "2027-01-28",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839020/85cffb129fb4acc10788d98cce09ce50b738feef/library_capsule_2x.jpg?t=1796471547",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839020/85cffb129fb4acc10788d98cce09ce50b738feef/library_capsule_2x.jpg?t=1798807776",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -8710,7 +8710,7 @@
    "title": "Sill Cats",
    "subtitle": "",
    "released": "2026-05-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1798722334",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4641700/ebbf52c4f17be2396cc28ca50c82303bd34981e8/library_capsule_2x.jpg?t=1798829899",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -9697,7 +9697,7 @@
    "title": "808s&Genetics",
    "subtitle": "",
    "released": "2023-09-01",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550630/library_600x900_2x.jpg?t=1693672057",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550630/library_600x900_2x.jpg?t=1798776735",
    "status": "wish",
    "tags": [],
    "vote": null,
@@ -10770,7 +10770,7 @@
    "title": "送小羊回家",
    "subtitle": "",
    "released": "2014-02-17",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259810/library_600x900_2x.jpg?t=1798732347",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259810/library_600x900_2x.jpg?t=1798819699",
    "status": "done",
    "tags": [],
    "vote": null,
@@ -11225,7 +11225,7 @@
    "title": "Nonozle",
    "subtitle": "",
    "released": "2022-08-12",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053580/library_600x900_2x.jpg?t=1797547614",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2053580/library_600x900_2x.jpg?t=1798820158",
    "status": "done",
    "tags": [],
    "vote": null,
